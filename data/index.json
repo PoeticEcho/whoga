@@ -5,8 +5,19 @@
     {
       "id": "2026-11-29",
       "date": "2026-11-29",
-      "label": "2026-11-29 09:27",
+      "label": "2026-11-29 21:27",
       "file": "2026-11-29.json",
+      "count": 122,
+      "declaredCount": 122,
+      "complete": true,
+      "sourceKind": "naver-live",
+      "collectedAt": "2026-11-29T21:27:27+09:00"
+    },
+    {
+      "id": "2026-11-29_nas_3bcc82aa57844ccaaf4fa45a6a0a6d6b",
+      "date": "2026-11-29",
+      "label": "2026-11-29 09:27",
+      "file": "2026-11-29_nas_3bcc82aa57844ccaaf4fa45a6a0a6d6b.json",
       "count": 122,
       "declaredCount": 122,
       "complete": true,
