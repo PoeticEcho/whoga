@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
   "date": "2026-11-29",
-  "collectedAt": "2026-11-29T03:23:19+09:00",
+  "collectedAt": "2026-11-29T15:23:23+09:00",
   "count": 5,
   "declaredCount": 5,
   "items": [
     {
-      "id": "nas_8638ca31d5af41ffa10185adc0578827_0",
+      "id": "nas_3fb9c458801046bdb975d3bc0b5156da_0",
       "articleId": null,
       "articleNos": [
         "2664203961",
@@ -34,7 +34,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_8638ca31d5af41ffa10185adc0578827_1",
+      "id": "nas_3fb9c458801046bdb975d3bc0b5156da_1",
       "articleId": "2663971145",
       "articleNos": [
         "2663971145"
@@ -54,7 +54,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_8638ca31d5af41ffa10185adc0578827_2",
+      "id": "nas_3fb9c458801046bdb975d3bc0b5156da_2",
       "articleId": "2663891019",
       "articleNos": [
         "2663891019"
@@ -74,7 +74,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_8638ca31d5af41ffa10185adc0578827_3",
+      "id": "nas_3fb9c458801046bdb975d3bc0b5156da_3",
       "articleId": null,
       "articleNos": [
         "2662663001",
@@ -96,7 +96,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_8638ca31d5af41ffa10185adc0578827_4",
+      "id": "nas_3fb9c458801046bdb975d3bc0b5156da_4",
       "articleId": "2661765111",
       "articleNos": [
         "2661765111"
@@ -122,9 +122,9 @@
     "kind": "naver-live",
     "url": "https://fin.land.naver.com/complexes/150278",
     "collectionPath": "nas-docker",
-    "runId": "8638ca31d5af41ffa10185adc0578827",
-    "importPath": "nas-imports/150278/8638ca31d5af41ffa10185adc0578827.json",
-    "importCommit": "8b40ff79f33f636113a6dce5e729b8c5ad3a9677",
+    "runId": "3fb9c458801046bdb975d3bc0b5156da",
+    "importPath": "nas-imports/150278/3fb9c458801046bdb975d3bc0b5156da.json",
+    "importCommit": "a675b0c710ead28f779fe09cda5778d669ebfe4d",
     "articleCount": 15
   },
   "validation": {
@@ -134,5 +134,5 @@
     "method": "nas-full-card-member-price-validation",
     "identityCount": 3
   },
-  "label": "2026-11-29 03:23"
+  "label": "2026-11-29 15:23"
 }
