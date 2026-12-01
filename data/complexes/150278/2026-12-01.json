@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
   "date": "2026-12-01",
-  "collectedAt": "2026-12-01T03:23:27+09:00",
+  "collectedAt": "2026-12-01T15:23:35+09:00",
   "count": 5,
   "declaredCount": 5,
   "items": [
     {
-      "id": "nas_70af3bebfad3481fb9fcf533d86e0183_0",
+      "id": "nas_6c4f535cda214caea23324a1c3b1601c_0",
       "articleId": null,
       "articleNos": [
         "2664203961",
@@ -34,7 +34,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_70af3bebfad3481fb9fcf533d86e0183_1",
+      "id": "nas_6c4f535cda214caea23324a1c3b1601c_1",
       "articleId": "2663971145",
       "articleNos": [
         "2663971145"
@@ -54,7 +54,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_70af3bebfad3481fb9fcf533d86e0183_2",
+      "id": "nas_6c4f535cda214caea23324a1c3b1601c_2",
       "articleId": "2663891019",
       "articleNos": [
         "2663891019"
@@ -74,7 +74,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_70af3bebfad3481fb9fcf533d86e0183_3",
+      "id": "nas_6c4f535cda214caea23324a1c3b1601c_3",
       "articleId": null,
       "articleNos": [
         "2662663001",
@@ -96,7 +96,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_70af3bebfad3481fb9fcf533d86e0183_4",
+      "id": "nas_6c4f535cda214caea23324a1c3b1601c_4",
       "articleId": "2661765111",
       "articleNos": [
         "2661765111"
@@ -122,9 +122,9 @@
     "kind": "naver-live",
     "url": "https://fin.land.naver.com/complexes/150278",
     "collectionPath": "nas-docker",
-    "runId": "70af3bebfad3481fb9fcf533d86e0183",
-    "importPath": "nas-imports/150278/70af3bebfad3481fb9fcf533d86e0183.json",
-    "importCommit": "46f79922f39d61e2a552d8791aee4bfe92741c88",
+    "runId": "6c4f535cda214caea23324a1c3b1601c",
+    "importPath": "nas-imports/150278/6c4f535cda214caea23324a1c3b1601c.json",
+    "importCommit": "d2cd086f7836a5a9a3112d98946ebeaf44184452",
     "articleCount": 15
   },
   "validation": {
@@ -134,5 +134,5 @@
     "method": "nas-full-card-member-price-validation",
     "identityCount": 3
   },
-  "label": "2026-12-01 03:23"
+  "label": "2026-12-01 15:23"
 }
