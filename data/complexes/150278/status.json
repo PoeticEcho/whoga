@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
   "lastAttemptResult": "success",
-  "lastAttemptAt": "2026-12-02T15:23:33+09:00",
-  "lastSuccessAt": "2026-12-02T15:23:33+09:00",
-  "latestCollectedDate": "2026-12-02",
+  "lastAttemptAt": "2026-12-03T03:23:40+09:00",
+  "lastSuccessAt": "2026-12-03T03:23:40+09:00",
+  "latestCollectedDate": "2026-12-03",
   "sourceKind": "naver-live",
-  "declaredCount": 6,
-  "verifiedCount": 6,
+  "declaredCount": 7,
+  "verifiedCount": 7,
   "collectionPath": "nas-docker",
   "transport": "nas-github-import",
   "message": "NAS 전체 카드·묶음 매물·가격 검증 후 공개 앱 자료로 변환했습니다."
