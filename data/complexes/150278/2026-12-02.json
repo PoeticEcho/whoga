@@ -1,12 +1,32 @@
 {
   "schemaVersion": 2,
   "date": "2026-12-02",
-  "collectedAt": "2026-12-02T03:23:32+09:00",
-  "count": 5,
-  "declaredCount": 5,
+  "collectedAt": "2026-12-02T15:23:33+09:00",
+  "count": 6,
+  "declaredCount": 6,
   "items": [
     {
-      "id": "nas_df7f6c1d30804197a5053e594b37db9b_0",
+      "id": "nas_1e416e010af746e690216792e073b1fd_0",
+      "articleId": "2665412478",
+      "articleNos": [
+        "2665412478"
+      ],
+      "dong": "101동",
+      "type": "115D㎡ (전용84.99D)",
+      "floor": "고/32층",
+      "direction": "남향",
+      "floorCat": "고층",
+      "priceRaw": "15억 8,000",
+      "minPrice": 15.8,
+      "maxPrice": 15.8,
+      "confirmDate": "2026.12.02",
+      "agencyCount": 1,
+      "agencyInfo": "",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_1e416e010af746e690216792e073b1fd_1",
       "articleId": null,
       "articleNos": [
         "2664203961",
@@ -34,7 +54,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_df7f6c1d30804197a5053e594b37db9b_1",
+      "id": "nas_1e416e010af746e690216792e073b1fd_2",
       "articleId": "2663971145",
       "articleNos": [
         "2663971145"
@@ -54,7 +74,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_df7f6c1d30804197a5053e594b37db9b_2",
+      "id": "nas_1e416e010af746e690216792e073b1fd_3",
       "articleId": "2663891019",
       "articleNos": [
         "2663891019"
@@ -74,7 +94,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_df7f6c1d30804197a5053e594b37db9b_3",
+      "id": "nas_1e416e010af746e690216792e073b1fd_4",
       "articleId": null,
       "articleNos": [
         "2662663001",
@@ -96,7 +116,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_df7f6c1d30804197a5053e594b37db9b_4",
+      "id": "nas_1e416e010af746e690216792e073b1fd_5",
       "articleId": "2661765111",
       "articleNos": [
         "2661765111"
@@ -122,17 +142,17 @@
     "kind": "naver-live",
     "url": "https://fin.land.naver.com/complexes/150278",
     "collectionPath": "nas-docker",
-    "runId": "df7f6c1d30804197a5053e594b37db9b",
-    "importPath": "nas-imports/150278/df7f6c1d30804197a5053e594b37db9b.json",
-    "importCommit": "8e8fa19c7352cec51f0887dcc30daca1e613a0e5",
-    "articleCount": 15
+    "runId": "1e416e010af746e690216792e073b1fd",
+    "importPath": "nas-imports/150278/1e416e010af746e690216792e073b1fd.json",
+    "importCommit": "ee49722caf18781a4765c5a6777f34571b3294b6",
+    "articleCount": 16
   },
   "validation": {
     "complete": true,
-    "declaredCount": 5,
-    "parsedCount": 5,
+    "declaredCount": 6,
+    "parsedCount": 6,
     "method": "nas-full-card-member-price-validation",
-    "identityCount": 3
+    "identityCount": 4
   },
-  "label": "2026-12-02 03:23"
+  "label": "2026-12-02 15:23"
 }
