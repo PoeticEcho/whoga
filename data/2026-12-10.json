@@ -1,25 +1,131 @@
 {
   "schemaVersion": 2,
   "date": "2026-12-10",
-  "collectedAt": "2026-12-10T09:27:58+09:00",
-  "count": 120,
-  "declaredCount": 120,
+  "collectedAt": "2026-12-10T21:28:09+09:00",
+  "count": 121,
+  "declaredCount": 121,
   "items": [
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_0",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_0",
+      "articleId": null,
+      "articleNos": [
+        "2667061777",
+        "2666925303",
+        "2666921519",
+        "2666963671",
+        "2666719036",
+        "2666137467",
+        "2666048138",
+        "2665125909",
+        "2664423977",
+        "2665527428",
+        "2664973702",
+        "2662458963",
+        "2662143157",
+        "2661789953",
+        "2662226242"
+      ],
+      "dong": "105동",
+      "type": "78OB",
+      "floor": "23/58층",
+      "direction": "남서향",
+      "floorCat": "중층",
+      "priceRaw": "6억",
+      "minPrice": 6.0,
+      "maxPrice": 6.0,
+      "confirmDate": "2026.12.10",
+      "agencyCount": 15,
+      "agencyInfo": "중개사 15곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_1",
+      "articleId": null,
+      "articleNos": [
+        "2667145379",
+        "2666853022",
+        "2666726349",
+        "2666430240",
+        "2666522144",
+        "2665952471",
+        "2665963203",
+        "2665252054",
+        "2665087513",
+        "2664924435",
+        "2664523323",
+        "2664240941",
+        "2664129472",
+        "2663225658",
+        "2662594337",
+        "2662424168",
+        "2662458988",
+        "2662106951",
+        "2662143166",
+        "2662069995",
+        "2661696656"
+      ],
+      "dong": "103동",
+      "type": "84OA",
+      "floor": "58/58층",
+      "direction": "북서향",
+      "floorCat": "고층",
+      "priceRaw": "7억 ~ 8억변동상승내역 보기",
+      "minPrice": 7.0,
+      "maxPrice": 8.0,
+      "confirmDate": "2026.12.10",
+      "agencyCount": 21,
+      "agencyInfo": "중개사 21곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_2",
+      "articleId": null,
+      "articleNos": [
+        "2667166935",
+        "2666569232",
+        "2666520565",
+        "2665946577",
+        "2665527423",
+        "2665423550",
+        "2665485570",
+        "2664059751",
+        "2663561369",
+        "2662768031",
+        "2663568975",
+        "2661550015",
+        "2660974087"
+      ],
+      "dong": "102동",
+      "type": "84OA",
+      "floor": "16/58층",
+      "direction": "북동향",
+      "floorCat": "저층",
+      "priceRaw": "6억 2,000",
+      "minPrice": 6.2,
+      "maxPrice": 6.2,
+      "confirmDate": "2026.12.10",
+      "agencyCount": 13,
+      "agencyInfo": "중개사 13곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_3",
       "articleId": null,
       "articleNos": [
         "2667065841",
-        "2666853481",
-        "2666958099",
-        "2666915202",
+        "2667166990",
         "2666955189",
+        "2666915202",
+        "2666958099",
         "2666724866",
-        "2666430934",
         "2666519490",
+        "2666430934",
         "2666154815",
-        "2666051768",
         "2665946828",
+        "2666051768",
         "2666718776",
         "2664921308",
         "2665405244",
@@ -30,9 +136,9 @@
         "2662858844",
         "2662673077",
         "2662424171",
-        "2662208729",
         "2662143149",
         "2662168500",
+        "2662208729",
         "2661550438"
       ],
       "dong": "101동",
@@ -50,7 +156,202 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_1",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_4",
+      "articleId": null,
+      "articleNos": [
+        "2667208917",
+        "2666853676",
+        "2664958587",
+        "2666027728",
+        "2666041498",
+        "2664743210",
+        "2664843641",
+        "2664878471",
+        "2661079070",
+        "2662678581",
+        "2662178744"
+      ],
+      "dong": "103동",
+      "type": "78OB",
+      "floor": "19/58층",
+      "direction": "남서향",
+      "floorCat": "저층",
+      "priceRaw": "5억 8,000",
+      "minPrice": 5.8,
+      "maxPrice": 5.8,
+      "confirmDate": "2026.12.10",
+      "agencyCount": 11,
+      "agencyInfo": "중개사 11곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_5",
+      "articleId": null,
+      "articleNos": [
+        "2667061781",
+        "2666400989",
+        "2666370938",
+        "2666048757",
+        "2665081986",
+        "2664921849",
+        "2665028993",
+        "2664820764",
+        "2666137837",
+        "2664244526",
+        "2664249388",
+        "2664675143",
+        "2663676768",
+        "2662226028"
+      ],
+      "dong": "102동",
+      "type": "78OB",
+      "floor": "36/58층",
+      "direction": "남서향",
+      "floorCat": "중층",
+      "priceRaw": "6억",
+      "minPrice": 6.0,
+      "maxPrice": 6.0,
+      "confirmDate": "2026.12.10",
+      "agencyCount": 14,
+      "agencyInfo": "중개사 14곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_6",
+      "articleId": null,
+      "articleNos": [
+        "2667166997",
+        "2666918192",
+        "2665932341",
+        "2665951556",
+        "2665405239",
+        "2666809201",
+        "2663943691",
+        "2664942941",
+        "2663667552",
+        "2662911105"
+      ],
+      "dong": "103동",
+      "type": "78OB",
+      "floor": "22/58층",
+      "direction": "남서향",
+      "floorCat": "중층",
+      "priceRaw": "5억 4,000 ~ 5억 5,000",
+      "minPrice": 5.4,
+      "maxPrice": 5.5,
+      "confirmDate": "2026.12.10",
+      "agencyCount": 10,
+      "agencyInfo": "중개사 10곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_7",
+      "articleId": null,
+      "articleNos": [
+        "2667061795",
+        "2666913302",
+        "2666725000",
+        "2666801693",
+        "2664523369",
+        "2665515852",
+        "2663805169",
+        "2664964153",
+        "2664858132",
+        "2663443013",
+        "2662783790",
+        "2662495237",
+        "2662458973",
+        "2662479608",
+        "2662424166",
+        "2663567703",
+        "2662143152",
+        "2661340515",
+        "2662070007"
+      ],
+      "dong": "102동",
+      "type": "78OB",
+      "floor": "54/58층",
+      "direction": "남서향",
+      "floorCat": "고층",
+      "priceRaw": "7억",
+      "minPrice": 7.0,
+      "maxPrice": 7.0,
+      "confirmDate": "2026.12.10",
+      "agencyCount": 19,
+      "agencyInfo": "중개사 19곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_8",
+      "articleId": null,
+      "articleNos": [
+        "2667166791",
+        "2667072775",
+        "2666914094",
+        "2666963673",
+        "2666724055",
+        "2666625114",
+        "2666570245",
+        "2666308415",
+        "2665951183",
+        "2662910820"
+      ],
+      "dong": "103동",
+      "type": "78OB",
+      "floor": "20/58층",
+      "direction": "남서향",
+      "floorCat": "중층",
+      "priceRaw": "5억 4,000",
+      "minPrice": 5.4,
+      "maxPrice": 5.4,
+      "confirmDate": "2026.12.10",
+      "agencyCount": 10,
+      "agencyInfo": "중개사 10곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_9",
+      "articleId": null,
+      "articleNos": [
+        "2666921526",
+        "2666912224",
+        "2665952459",
+        "2666055832",
+        "2665527431",
+        "2666808924",
+        "2665082008",
+        "2665231250",
+        "2665089707",
+        "2664620688",
+        "2663942516",
+        "2664984632",
+        "2663567357",
+        "2662731984",
+        "2662581522",
+        "2661790376",
+        "2661550879"
+      ],
+      "dong": "102동",
+      "type": "78OB",
+      "floor": "47/58층",
+      "direction": "남동향",
+      "floorCat": "고층",
+      "priceRaw": "6억 2,000",
+      "minPrice": 6.2,
+      "maxPrice": 6.2,
+      "confirmDate": "2026.12.09",
+      "agencyCount": 17,
+      "agencyInfo": "중개사 17곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_10",
       "articleId": null,
       "articleNos": [
         "2666921544",
@@ -78,112 +379,17 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_2",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_11",
       "articleId": null,
       "articleNos": [
-        "2666853312",
-        "2666914094",
-        "2666963673",
-        "2666625114",
-        "2666724055",
-        "2666643997",
-        "2666570245",
-        "2666308415",
-        "2665951183",
-        "2662910820"
-      ],
-      "dong": "103동",
-      "type": "78OB",
-      "floor": "20/58층",
-      "direction": "남서향",
-      "floorCat": "중층",
-      "priceRaw": "5억 4,000",
-      "minPrice": 5.4,
-      "maxPrice": 5.4,
-      "confirmDate": "2026.12.09",
-      "agencyCount": 10,
-      "agencyInfo": "중개사 10곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_3",
-      "articleId": null,
-      "articleNos": [
-        "2666913302",
-        "2666801693",
-        "2666725000",
-        "2664523369",
-        "2665515852",
-        "2663805169",
-        "2664858132",
-        "2664964153",
-        "2663443013",
-        "2662783790",
-        "2662495237",
-        "2662458973",
-        "2662424166",
-        "2662479608",
-        "2663567703",
-        "2662143152",
-        "2661340515",
-        "2662070007"
-      ],
-      "dong": "102동",
-      "type": "78OB",
-      "floor": "54/58층",
-      "direction": "남서향",
-      "floorCat": "고층",
-      "priceRaw": "7억",
-      "minPrice": 7.0,
-      "maxPrice": 7.0,
-      "confirmDate": "2026.12.09",
-      "agencyCount": 18,
-      "agencyInfo": "중개사 18곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_4",
-      "articleId": null,
-      "articleNos": [
-        "2666853483",
-        "2666918192",
-        "2665951556",
-        "2665932341",
-        "2665405239",
-        "2666809201",
-        "2663943691",
-        "2664942941",
-        "2663667552",
-        "2662911105"
-      ],
-      "dong": "103동",
-      "type": "78OB",
-      "floor": "22/58층",
-      "direction": "남서향",
-      "floorCat": "중층",
-      "priceRaw": "5억 4,000 ~ 5억 5,000",
-      "minPrice": 5.4,
-      "maxPrice": 5.5,
-      "confirmDate": "2026.12.09",
-      "agencyCount": 10,
-      "agencyInfo": "중개사 10곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_5",
-      "articleId": null,
-      "articleNos": [
-        "2666917970",
         "2666963682",
+        "2666917970",
         "2666724217",
-        "2666570676",
         "2666401558",
+        "2666570676",
         "2666151855",
-        "2665957928",
         "2666027106",
+        "2665957928",
         "2664820822",
         "2664674394",
         "2662911416",
@@ -204,187 +410,19 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_6",
-      "articleId": null,
-      "articleNos": [
-        "2666853304",
-        "2666569232",
-        "2666520565",
-        "2665946577",
-        "2665527423",
-        "2665423550",
-        "2665485570",
-        "2664059751",
-        "2663561369",
-        "2662768031",
-        "2663568975",
-        "2661550015",
-        "2660974087"
-      ],
-      "dong": "102동",
-      "type": "84OA",
-      "floor": "16/58층",
-      "direction": "북동향",
-      "floorCat": "저층",
-      "priceRaw": "6억 2,000",
-      "minPrice": 6.2,
-      "maxPrice": 6.2,
-      "confirmDate": "2026.12.09",
-      "agencyCount": 13,
-      "agencyInfo": "중개사 13곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_7",
-      "articleId": null,
-      "articleNos": [
-        "2666925303",
-        "2666921519",
-        "2666963671",
-        "2666719036",
-        "2666137467",
-        "2666048138",
-        "2665125909",
-        "2664423977",
-        "2665527428",
-        "2664973702",
-        "2662458963",
-        "2662143157",
-        "2661789953",
-        "2662226242"
-      ],
-      "dong": "105동",
-      "type": "78OB",
-      "floor": "23/58층",
-      "direction": "남서향",
-      "floorCat": "중층",
-      "priceRaw": "6억",
-      "minPrice": 6.0,
-      "maxPrice": 6.0,
-      "confirmDate": "2026.12.09",
-      "agencyCount": 14,
-      "agencyInfo": "중개사 14곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_8",
-      "articleId": null,
-      "articleNos": [
-        "2666853022",
-        "2666726349",
-        "2666430240",
-        "2666522144",
-        "2665952471",
-        "2665963203",
-        "2665087513",
-        "2665252054",
-        "2664924435",
-        "2664523323",
-        "2664240941",
-        "2664129472",
-        "2663225658",
-        "2662594337",
-        "2662424168",
-        "2662458988",
-        "2662106951",
-        "2662143166",
-        "2662069995",
-        "2661696656"
-      ],
-      "dong": "103동",
-      "type": "84OA",
-      "floor": "58/58층",
-      "direction": "북서향",
-      "floorCat": "고층",
-      "priceRaw": "7억 ~ 8억",
-      "minPrice": 7.0,
-      "maxPrice": 8.0,
-      "confirmDate": "2026.12.09",
-      "agencyCount": 20,
-      "agencyInfo": "중개사 20곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_9",
-      "articleId": null,
-      "articleNos": [
-        "2666921526",
-        "2666912224",
-        "2666055832",
-        "2665952459",
-        "2665527431",
-        "2666808924",
-        "2665089707",
-        "2665082008",
-        "2665231250",
-        "2664620688",
-        "2663942516",
-        "2664984632",
-        "2663567357",
-        "2662731984",
-        "2662581522",
-        "2661790376",
-        "2661550879"
-      ],
-      "dong": "102동",
-      "type": "78OB",
-      "floor": "47/58층",
-      "direction": "남동향",
-      "floorCat": "고층",
-      "priceRaw": "6억 2,000",
-      "minPrice": 6.2,
-      "maxPrice": 6.2,
-      "confirmDate": "2026.12.09",
-      "agencyCount": 17,
-      "agencyInfo": "중개사 17곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_10",
-      "articleId": null,
-      "articleNos": [
-        "2666853676",
-        "2664958587",
-        "2666027728",
-        "2666041498",
-        "2664843641",
-        "2664743210",
-        "2664878471",
-        "2661079070",
-        "2662678581",
-        "2662178744"
-      ],
-      "dong": "103동",
-      "type": "78OB",
-      "floor": "19/58층",
-      "direction": "남서향",
-      "floorCat": "저층",
-      "priceRaw": "5억 8,000",
-      "minPrice": 5.8,
-      "maxPrice": 5.8,
-      "confirmDate": "2026.12.09",
-      "agencyCount": 10,
-      "agencyInfo": "중개사 10곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_11",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_12",
       "articleId": null,
       "articleNos": [
         "2666719804",
         "2666514500",
         "2666065841",
+        "2667190432",
         "2665532171",
         "2665563079",
         "2665235120",
         "2665087504",
-        "2664741421",
         "2664920910",
+        "2664741421",
         "2666173132",
         "2664523404",
         "2663864113",
@@ -396,8 +434,8 @@
         "2662575457",
         "2662424210",
         "2662208683",
-        "2662143117",
         "2662075003",
+        "2662143117",
         "2661695926",
         "2661345156"
       ],
@@ -409,19 +447,69 @@
       "priceRaw": "7억",
       "minPrice": 7.0,
       "maxPrice": 7.0,
-      "confirmDate": "2026.12.08",
-      "agencyCount": 24,
-      "agencyInfo": "중개사 24곳 공동등록",
+      "confirmDate": "2026.12.10",
+      "agencyCount": 25,
+      "agencyInfo": "중개사 25곳 공동등록",
       "desc": "",
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_12",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_13",
+      "articleId": null,
+      "articleNos": [
+        "2666707650",
+        "2667061782",
+        "2664316053",
+        "2664316819"
+      ],
+      "dong": "102동",
+      "type": "78OB",
+      "floor": "31/58층",
+      "direction": "남서향",
+      "floorCat": "중층",
+      "priceRaw": "6억 ~ 6억 6,000",
+      "minPrice": 6.0,
+      "maxPrice": 6.6,
+      "confirmDate": "2026.12.10",
+      "agencyCount": 4,
+      "agencyInfo": "중개사 4곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_14",
+      "articleId": null,
+      "articleNos": [
+        "2666569983",
+        "2665485992",
+        "2664936885",
+        "2662700814",
+        "2662735197",
+        "2662074374",
+        "2661419324",
+        "2662678887"
+      ],
+      "dong": "103동",
+      "type": "84OA",
+      "floor": "29/58층",
+      "direction": "북서향",
+      "floorCat": "중층",
+      "priceRaw": "6억 9,000 ~ 7억 2,000",
+      "minPrice": 6.9,
+      "maxPrice": 7.2,
+      "confirmDate": "2026.12.07",
+      "agencyCount": 8,
+      "agencyInfo": "중개사 8곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_15",
       "articleId": null,
       "articleNos": [
         "2666545059",
-        "2666464600",
         "2666484198",
+        "2666464600",
         "2666147200",
         "2666137727",
         "2665659472",
@@ -449,88 +537,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_13",
-      "articleId": null,
-      "articleNos": [
-        "2666370938",
-        "2666400989",
-        "2666048757",
-        "2665081986",
-        "2665028993",
-        "2664921849",
-        "2664820764",
-        "2666137837",
-        "2664249388",
-        "2664244526",
-        "2664675143",
-        "2663676768",
-        "2662226028"
-      ],
-      "dong": "102동",
-      "type": "78OB",
-      "floor": "36/58층",
-      "direction": "남서향",
-      "floorCat": "중층",
-      "priceRaw": "6억",
-      "minPrice": 6.0,
-      "maxPrice": 6.0,
-      "confirmDate": "2026.12.07",
-      "agencyCount": 13,
-      "agencyInfo": "중개사 13곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_14",
-      "articleId": null,
-      "articleNos": [
-        "2666569983",
-        "2665485992",
-        "2664936885",
-        "2662700814",
-        "2662735197",
-        "2662074374",
-        "2661419324",
-        "2662678887"
-      ],
-      "dong": "103동",
-      "type": "84OA",
-      "floor": "29/58층",
-      "direction": "북서향",
-      "floorCat": "중층",
-      "priceRaw": "6억 9,000 ~ 7억 2,000",
-      "minPrice": 6.9,
-      "maxPrice": 7.2,
-      "confirmDate": "2026.12.07",
-      "agencyCount": 8,
-      "agencyInfo": "중개사 8곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_15",
-      "articleId": null,
-      "articleNos": [
-        "2666707650",
-        "2664316053",
-        "2664316819"
-      ],
-      "dong": "102동",
-      "type": "78OB",
-      "floor": "31/58층",
-      "direction": "남서향",
-      "floorCat": "중층",
-      "priceRaw": "6억 ~ 6억 6,000",
-      "minPrice": 6.0,
-      "maxPrice": 6.6,
-      "confirmDate": "2026.12.08",
-      "agencyCount": 3,
-      "agencyInfo": "중개사 3곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_16",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_16",
       "articleId": null,
       "articleNos": [
         "2666066196",
@@ -540,12 +547,12 @@
         "2664820854",
         "2664523367",
         "2665658569",
-        "2664919143",
         "2664953320",
         "2664858045",
+        "2664919143",
         "2663443004",
-        "2663570687",
         "2663419316",
+        "2663570687",
         "2664089334",
         "2662731952",
         "2662494064",
@@ -555,8 +562,8 @@
         "2661697748",
         "2662580676",
         "2662634600",
-        "2662208715",
-        "2662143171"
+        "2662143171",
+        "2662208715"
       ],
       "dong": "105동",
       "type": "78OB",
@@ -573,7 +580,267 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_17",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_17",
+      "articleId": null,
+      "articleNos": [
+        "2667061775",
+        "2665028982"
+      ],
+      "dong": "102동",
+      "type": "78OB",
+      "floor": "고/58층",
+      "direction": "남동향",
+      "floorCat": "고층",
+      "priceRaw": "6억 ~ 6억 2,000",
+      "minPrice": 6.0,
+      "maxPrice": 6.2,
+      "confirmDate": "2026.12.10",
+      "agencyCount": 2,
+      "agencyInfo": "중개사 2곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_18",
+      "articleId": null,
+      "articleNos": [
+        "2667063144",
+        "2663297725"
+      ],
+      "dong": "103동",
+      "type": "84OA",
+      "floor": "중/58층",
+      "direction": "북서향",
+      "floorCat": "중층",
+      "priceRaw": "7억 2,000",
+      "minPrice": 7.2,
+      "maxPrice": 7.2,
+      "confirmDate": "2026.12.10",
+      "agencyCount": 2,
+      "agencyInfo": "중개사 2곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_19",
+      "articleId": null,
+      "articleNos": [
+        "2667199854",
+        "2666021897"
+      ],
+      "dong": "103동",
+      "type": "84OA",
+      "floor": "고/58층",
+      "direction": "북서향",
+      "floorCat": "고층",
+      "priceRaw": "10억",
+      "minPrice": 10.0,
+      "maxPrice": 10.0,
+      "confirmDate": "2026.12.10",
+      "agencyCount": 2,
+      "agencyInfo": "중개사 2곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_20",
+      "articleId": null,
+      "articleNos": [
+        "2667194548",
+        "2666401317",
+        "2666162547",
+        "2665484982",
+        "2665520858",
+        "2664674649",
+        "2664475121",
+        "2664244521",
+        "2663225659",
+        "2662712306"
+      ],
+      "dong": "102동",
+      "type": "78OB",
+      "floor": "고/58층",
+      "direction": "남서향",
+      "floorCat": "고층",
+      "priceRaw": "6억 ~ 6억 7,000",
+      "minPrice": 6.0,
+      "maxPrice": 6.7,
+      "confirmDate": "2026.12.10",
+      "agencyCount": 10,
+      "agencyInfo": "중개사 10곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_21",
+      "articleId": null,
+      "articleNos": [
+        "2667164622",
+        "2665931684",
+        "2666060035",
+        "2665405251",
+        "2664230093",
+        "2663567580",
+        "2663418604",
+        "2662587819",
+        "2661345968"
+      ],
+      "dong": "103동",
+      "type": "78OB",
+      "floor": "고/58층",
+      "direction": "남서향",
+      "floorCat": "고층",
+      "priceRaw": "6억 5,000",
+      "minPrice": 6.5,
+      "maxPrice": 6.5,
+      "confirmDate": "2026.12.10",
+      "agencyCount": 9,
+      "agencyInfo": "중개사 9곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_22",
+      "articleId": null,
+      "articleNos": [
+        "2667061787",
+        "2666997420",
+        "2664131486",
+        "2664842958",
+        "2662587260",
+        "2662096590"
+      ],
+      "dong": "105동",
+      "type": "84OA",
+      "floor": "고/58층",
+      "direction": "북서향",
+      "floorCat": "고층",
+      "priceRaw": "7억",
+      "minPrice": 7.0,
+      "maxPrice": 7.0,
+      "confirmDate": "2026.12.10",
+      "agencyCount": 6,
+      "agencyInfo": "중개사 6곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_23",
+      "articleId": "2667061791",
+      "articleNos": [
+        "2667061791"
+      ],
+      "dong": "105동",
+      "type": "84OA",
+      "floor": "저/58층",
+      "direction": "북서향",
+      "floorCat": "저층",
+      "priceRaw": "6억 8,000",
+      "minPrice": 6.8,
+      "maxPrice": 6.8,
+      "confirmDate": "2026.12.10",
+      "agencyCount": 1,
+      "agencyInfo": "",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_24",
+      "articleId": null,
+      "articleNos": [
+        "2667061772",
+        "2666620398",
+        "2666518640",
+        "2666173141",
+        "2666160679",
+        "2662353743",
+        "2660910629"
+      ],
+      "dong": "101동",
+      "type": "78OB",
+      "floor": "고/58층",
+      "direction": "남서향",
+      "floorCat": "고층",
+      "priceRaw": "6억 5,000",
+      "minPrice": 6.5,
+      "maxPrice": 6.5,
+      "confirmDate": "2026.12.10",
+      "agencyCount": 7,
+      "agencyInfo": "중개사 7곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_25",
+      "articleId": null,
+      "articleNos": [
+        "2667207053",
+        "2662170025",
+        "2661809059",
+        "2661549157"
+      ],
+      "dong": "102동",
+      "type": "84OA",
+      "floor": "고/58층",
+      "direction": "북동향",
+      "floorCat": "고층",
+      "priceRaw": "7억 ~ 7억 5,000",
+      "minPrice": 7.0,
+      "maxPrice": 7.5,
+      "confirmDate": "2026.12.10",
+      "agencyCount": 4,
+      "agencyInfo": "중개사 4곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_26",
+      "articleId": null,
+      "articleNos": [
+        "2667061771",
+        "2666780680"
+      ],
+      "dong": "105동",
+      "type": "78OB",
+      "floor": "고/58층",
+      "direction": "남서향",
+      "floorCat": "고층",
+      "priceRaw": "6억 2,000",
+      "minPrice": 6.2,
+      "maxPrice": 6.2,
+      "confirmDate": "2026.12.10",
+      "agencyCount": 2,
+      "agencyInfo": "중개사 2곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_27",
+      "articleId": null,
+      "articleNos": [
+        "2667190742",
+        "2663089384",
+        "2663415999",
+        "2663568137",
+        "2663299481",
+        "2662595897"
+      ],
+      "dong": "101동",
+      "type": "78OB",
+      "floor": "저/58층",
+      "direction": "남서향",
+      "floorCat": "저층",
+      "priceRaw": "7억",
+      "minPrice": 7.0,
+      "maxPrice": 7.0,
+      "confirmDate": "2026.12.10",
+      "agencyCount": 6,
+      "agencyInfo": "중개사 6곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_28",
       "articleId": null,
       "articleNos": [
         "2665726252",
@@ -601,14 +868,166 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_18",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_29",
       "articleId": null,
       "articleNos": [
-        "2666853703",
-        "2666570409",
-        "2664786465"
+        "2666837755",
+        "2666963464",
+        "2666073458",
+        "2666072502",
+        "2665429799",
+        "2665125481",
+        "2664820721",
+        "2661812989"
+      ],
+      "dong": "102동",
+      "type": "84OA",
+      "floor": "중/58층",
+      "direction": "북동향",
+      "floorCat": "중층",
+      "priceRaw": "7억",
+      "minPrice": 7.0,
+      "maxPrice": 7.0,
+      "confirmDate": "2026.12.09",
+      "agencyCount": 8,
+      "agencyInfo": "중개사 8곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_30",
+      "articleId": null,
+      "articleNos": [
+        "2666853498",
+        "2666052261",
+        "2664062177",
+        "2663643809",
+        "2662424178"
       ],
       "dong": "103동",
+      "type": "78OB",
+      "floor": "고/58층",
+      "direction": "남서향",
+      "floorCat": "고층",
+      "priceRaw": "6억",
+      "minPrice": 6.0,
+      "maxPrice": 6.0,
+      "confirmDate": "2026.12.09",
+      "agencyCount": 5,
+      "agencyInfo": "중개사 5곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_31",
+      "articleId": null,
+      "articleNos": [
+        "2666918748",
+        "2666519847",
+        "2666156304",
+        "2665143535",
+        "2664919628",
+        "2664845809",
+        "2664654220",
+        "2663487562",
+        "2663283975",
+        "2663355159"
+      ],
+      "dong": "105동",
+      "type": "84OA",
+      "floor": "저/58층",
+      "direction": "북서향",
+      "floorCat": "저층",
+      "priceRaw": "6억",
+      "minPrice": 6.0,
+      "maxPrice": 6.0,
+      "confirmDate": "2026.12.09",
+      "agencyCount": 10,
+      "agencyInfo": "중개사 10곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_32",
+      "articleId": null,
+      "articleNos": [
+        "2666853275",
+        "2666962536",
+        "2666898821",
+        "2666725127",
+        "2666569715",
+        "2666020922",
+        "2665715108",
+        "2664936516",
+        "2663969828",
+        "2663649034",
+        "2663318256",
+        "2662678761",
+        "2662590373",
+        "2662424203",
+        "2662208725",
+        "2661956795"
+      ],
+      "dong": "102동",
+      "type": "84OA",
+      "floor": "중/58층",
+      "direction": "북동향",
+      "floorCat": "중층",
+      "priceRaw": "6억 5,000",
+      "minPrice": 6.5,
+      "maxPrice": 6.5,
+      "confirmDate": "2026.12.09",
+      "agencyCount": 16,
+      "agencyInfo": "중개사 16곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_33",
+      "articleId": null,
+      "articleNos": [
+        "2666853495",
+        "2666921549",
+        "2666571157",
+        "2666073277",
+        "2665857067",
+        "2664797979",
+        "2662911502",
+        "2662585402",
+        "2662143161"
+      ],
+      "dong": "101동",
+      "type": "78OB",
+      "floor": "저/58층",
+      "direction": "남서향",
+      "floorCat": "저층",
+      "priceRaw": "5억 7,000",
+      "minPrice": 5.7,
+      "maxPrice": 5.7,
+      "confirmDate": "2026.12.09",
+      "agencyCount": 9,
+      "agencyInfo": "중개사 9곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_34",
+      "articleId": null,
+      "articleNos": [
+        "2666921532",
+        "2666853300",
+        "2666429022",
+        "2666424316",
+        "2666073215",
+        "2666031823",
+        "2665521488",
+        "2665492790",
+        "2664656442",
+        "2664076790",
+        "2662677864",
+        "2662143130"
+      ],
+      "dong": "105동",
       "type": "78OB",
       "floor": "중/58층",
       "direction": "남서향",
@@ -617,13 +1036,13 @@
       "minPrice": 5.7,
       "maxPrice": 5.7,
       "confirmDate": "2026.12.09",
-      "agencyCount": 3,
-      "agencyInfo": "중개사 3곳 공동등록",
+      "agencyCount": 12,
+      "agencyInfo": "중개사 12곳 공동등록",
       "desc": "",
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_19",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_35",
       "articleId": null,
       "articleNos": [
         "2666921570",
@@ -651,177 +1070,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_20",
-      "articleId": null,
-      "articleNos": [
-        "2666853498",
-        "2666052261",
-        "2664062177",
-        "2663643809",
-        "2662424178"
-      ],
-      "dong": "103동",
-      "type": "78OB",
-      "floor": "고/58층",
-      "direction": "남서향",
-      "floorCat": "고층",
-      "priceRaw": "6억",
-      "minPrice": 6.0,
-      "maxPrice": 6.0,
-      "confirmDate": "2026.12.09",
-      "agencyCount": 5,
-      "agencyInfo": "중개사 5곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_21",
-      "articleId": null,
-      "articleNos": [
-        "2666853275",
-        "2666898821",
-        "2666962536",
-        "2666725127",
-        "2666569715",
-        "2666020922",
-        "2665715108",
-        "2664936516",
-        "2663969828",
-        "2663649034",
-        "2663318256",
-        "2662590373",
-        "2662678761",
-        "2662424203",
-        "2662208725",
-        "2661956795"
-      ],
-      "dong": "102동",
-      "type": "84OA",
-      "floor": "중/58층",
-      "direction": "북동향",
-      "floorCat": "중층",
-      "priceRaw": "6억 5,000",
-      "minPrice": 6.5,
-      "maxPrice": 6.5,
-      "confirmDate": "2026.12.09",
-      "agencyCount": 16,
-      "agencyInfo": "중개사 16곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_22",
-      "articleId": null,
-      "articleNos": [
-        "2666918748",
-        "2666519847",
-        "2666156304",
-        "2665143535",
-        "2664845809",
-        "2664919628",
-        "2664654220",
-        "2663487562",
-        "2663355159",
-        "2663283975"
-      ],
-      "dong": "105동",
-      "type": "84OA",
-      "floor": "저/58층",
-      "direction": "북서향",
-      "floorCat": "저층",
-      "priceRaw": "6억",
-      "minPrice": 6.0,
-      "maxPrice": 6.0,
-      "confirmDate": "2026.12.09",
-      "agencyCount": 10,
-      "agencyInfo": "중개사 10곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_23",
-      "articleId": null,
-      "articleNos": [
-        "2666837755",
-        "2666963464",
-        "2666073458",
-        "2666072502",
-        "2665429799",
-        "2665125481",
-        "2664820721",
-        "2661812989"
-      ],
-      "dong": "102동",
-      "type": "84OA",
-      "floor": "중/58층",
-      "direction": "북동향",
-      "floorCat": "중층",
-      "priceRaw": "7억",
-      "minPrice": 7.0,
-      "maxPrice": 7.0,
-      "confirmDate": "2026.12.09",
-      "agencyCount": 8,
-      "agencyInfo": "중개사 8곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_24",
-      "articleId": null,
-      "articleNos": [
-        "2666853300",
-        "2666921532",
-        "2666429022",
-        "2666424316",
-        "2666073215",
-        "2666031823",
-        "2665492790",
-        "2665521488",
-        "2664656442",
-        "2664076790",
-        "2662677864",
-        "2662143130"
-      ],
-      "dong": "105동",
-      "type": "78OB",
-      "floor": "중/58층",
-      "direction": "남서향",
-      "floorCat": "중층",
-      "priceRaw": "5억 7,000",
-      "minPrice": 5.7,
-      "maxPrice": 5.7,
-      "confirmDate": "2026.12.09",
-      "agencyCount": 12,
-      "agencyInfo": "중개사 12곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_25",
-      "articleId": null,
-      "articleNos": [
-        "2666997420",
-        "2664131486",
-        "2664842958",
-        "2662587260",
-        "2662096590"
-      ],
-      "dong": "105동",
-      "type": "84OA",
-      "floor": "고/58층",
-      "direction": "북서향",
-      "floorCat": "고층",
-      "priceRaw": "7억",
-      "minPrice": 7.0,
-      "maxPrice": 7.0,
-      "confirmDate": "2026.12.09",
-      "agencyCount": 5,
-      "agencyInfo": "중개사 5곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_26",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_36",
       "articleId": null,
       "articleNos": [
         "2666969544",
@@ -848,65 +1097,29 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_27",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_37",
       "articleId": null,
       "articleNos": [
-        "2666921549",
-        "2666853495",
-        "2666571157",
-        "2666073277",
-        "2665857067",
-        "2664797979",
-        "2662911502",
-        "2662585402",
-        "2662143161"
+        "2666853703",
+        "2666570409",
+        "2664786465"
       ],
-      "dong": "101동",
+      "dong": "103동",
       "type": "78OB",
-      "floor": "저/58층",
+      "floor": "중/58층",
       "direction": "남서향",
-      "floorCat": "저층",
+      "floorCat": "중층",
       "priceRaw": "5억 7,000",
       "minPrice": 5.7,
       "maxPrice": 5.7,
       "confirmDate": "2026.12.09",
-      "agencyCount": 9,
-      "agencyInfo": "중개사 9곳 공동등록",
+      "agencyCount": 3,
+      "agencyInfo": "중개사 3곳 공동등록",
       "desc": "",
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_28",
-      "articleId": null,
-      "articleNos": [
-        "2665482633",
-        "2664523363",
-        "2664167287",
-        "2663299012",
-        "2662593268",
-        "2662695961",
-        "2662458915",
-        "2663568780",
-        "2662143122",
-        "2661814272",
-        "2660809900"
-      ],
-      "dong": "102동",
-      "type": "84OA",
-      "floor": "56/58층",
-      "direction": "북동향",
-      "floorCat": "고층",
-      "priceRaw": "7억 5,000 ~ 8억",
-      "minPrice": 7.5,
-      "maxPrice": 8.0,
-      "confirmDate": "2026.12.02",
-      "agencyCount": 11,
-      "agencyInfo": "중개사 11곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_29",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_38",
       "articleId": null,
       "articleNos": [
         "2665340589",
@@ -933,13 +1146,66 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_30",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_39",
       "articleId": null,
       "articleNos": [
-        "2666808925",
-        "2664979661"
+        "2665482633",
+        "2664523363",
+        "2664167287",
+        "2663299012",
+        "2662695961",
+        "2662593268",
+        "2662458915",
+        "2663568780",
+        "2662143122",
+        "2661814272",
+        "2660809900"
       ],
-      "dong": "105동",
+      "dong": "102동",
+      "type": "84OA",
+      "floor": "56/58층",
+      "direction": "북동향",
+      "floorCat": "고층",
+      "priceRaw": "7억 5,000 ~ 8억",
+      "minPrice": 7.5,
+      "maxPrice": 8.0,
+      "confirmDate": "2026.12.02",
+      "agencyCount": 11,
+      "agencyInfo": "중개사 11곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_40",
+      "articleId": null,
+      "articleNos": [
+        "2666625432",
+        "2665852907",
+        "2664167291"
+      ],
+      "dong": "102동",
+      "type": "84OA",
+      "floor": "고/58층",
+      "direction": "북서향",
+      "floorCat": "고층",
+      "priceRaw": "8억",
+      "minPrice": 8.0,
+      "maxPrice": 8.0,
+      "confirmDate": "2026.12.08",
+      "agencyCount": 3,
+      "agencyInfo": "중개사 3곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_41",
+      "articleId": null,
+      "articleNos": [
+        "2666724917",
+        "2664949079",
+        "2664278699"
+      ],
+      "dong": "103동",
       "type": "78OB",
       "floor": "고/58층",
       "direction": "남서향",
@@ -948,68 +1214,20 @@
       "minPrice": 6.5,
       "maxPrice": 6.5,
       "confirmDate": "2026.12.08",
-      "agencyCount": 2,
-      "agencyInfo": "중개사 2곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_31",
-      "articleId": null,
-      "articleNos": [
-        "2666712334",
-        "2666073341",
-        "2666173676",
-        "2666050210",
-        "2662424205",
-        "2662143174",
-        "2661346729"
-      ],
-      "dong": "102동",
-      "type": "78OB",
-      "floor": "고/58층",
-      "direction": "남동향",
-      "floorCat": "고층",
-      "priceRaw": "6억",
-      "minPrice": 6.0,
-      "maxPrice": 6.0,
-      "confirmDate": "2026.12.08",
-      "agencyCount": 7,
-      "agencyInfo": "중개사 7곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_32",
-      "articleId": null,
-      "articleNos": [
-        "2666734138",
-        "2663460778",
-        "2661867798"
-      ],
-      "dong": "102동",
-      "type": "84OA",
-      "floor": "중/58층",
-      "direction": "북서향",
-      "floorCat": "중층",
-      "priceRaw": "8억 3,000",
-      "minPrice": 8.3,
-      "maxPrice": 8.3,
-      "confirmDate": "2026.12.08",
       "agencyCount": 3,
       "agencyInfo": "중개사 3곳 공동등록",
       "desc": "",
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_33",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_42",
       "articleId": null,
       "articleNos": [
         "2666715795",
         "2666461915",
         "2666050927",
-        "2665508825",
         "2665405249",
+        "2665508825",
         "2664974545",
         "2664609479",
         "2664475610",
@@ -1033,7 +1251,94 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_34",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_43",
+      "articleId": null,
+      "articleNos": [
+        "2666616424",
+        "2666381386",
+        "2663938102"
+      ],
+      "dong": "102동",
+      "type": "78OB",
+      "floor": "저/58층",
+      "direction": "남동향",
+      "floorCat": "저층",
+      "priceRaw": "6억",
+      "minPrice": 6.0,
+      "maxPrice": 6.0,
+      "confirmDate": "2026.12.08",
+      "agencyCount": 3,
+      "agencyInfo": "중개사 3곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_44",
+      "articleId": null,
+      "articleNos": [
+        "2666808925",
+        "2664979661"
+      ],
+      "dong": "105동",
+      "type": "78OB",
+      "floor": "고/58층",
+      "direction": "남서향",
+      "floorCat": "고층",
+      "priceRaw": "6억 5,000",
+      "minPrice": 6.5,
+      "maxPrice": 6.5,
+      "confirmDate": "2026.12.08",
+      "agencyCount": 2,
+      "agencyInfo": "중개사 2곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_45",
+      "articleId": null,
+      "articleNos": [
+        "2666616698",
+        "2666518968",
+        "2661790387"
+      ],
+      "dong": "101동",
+      "type": "78OB",
+      "floor": "고/58층",
+      "direction": "남서향",
+      "floorCat": "고층",
+      "priceRaw": "6억 5,000",
+      "minPrice": 6.5,
+      "maxPrice": 6.5,
+      "confirmDate": "2026.12.08",
+      "agencyCount": 3,
+      "agencyInfo": "중개사 3곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_46",
+      "articleId": null,
+      "articleNos": [
+        "2666734138",
+        "2663460778",
+        "2661867798"
+      ],
+      "dong": "102동",
+      "type": "84OA",
+      "floor": "중/58층",
+      "direction": "북서향",
+      "floorCat": "중층",
+      "priceRaw": "8억 3,000",
+      "minPrice": 8.3,
+      "maxPrice": 8.3,
+      "confirmDate": "2026.12.08",
+      "agencyCount": 3,
+      "agencyInfo": "중개사 3곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_47",
       "articleId": null,
       "articleNos": [
         "2666718571",
@@ -1056,18 +1361,18 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_35",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_48",
       "articleId": null,
       "articleNos": [
-        "2666616698",
-        "2666518968",
-        "2661790387"
+        "2666802761",
+        "2666720457",
+        "2664672604"
       ],
-      "dong": "101동",
+      "dong": "102동",
       "type": "78OB",
-      "floor": "고/58층",
+      "floor": "중/58층",
       "direction": "남서향",
-      "floorCat": "고층",
+      "floorCat": "중층",
       "priceRaw": "6억 5,000",
       "minPrice": 6.5,
       "maxPrice": 6.5,
@@ -1078,58 +1383,37 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_36",
-      "articleId": "2666780680",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_49",
+      "articleId": null,
       "articleNos": [
-        "2666780680"
+        "2666712334",
+        "2666173676",
+        "2666073341",
+        "2666050210",
+        "2662424205",
+        "2662143174",
+        "2661346729"
       ],
-      "dong": "105동",
+      "dong": "102동",
       "type": "78OB",
       "floor": "고/58층",
-      "direction": "남서향",
+      "direction": "남동향",
       "floorCat": "고층",
-      "priceRaw": "6억 2,000",
-      "minPrice": 6.2,
-      "maxPrice": 6.2,
-      "confirmDate": "2026.12.08",
-      "agencyCount": 1,
-      "agencyInfo": "",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_37",
-      "articleId": null,
-      "articleNos": [
-        "2666713060",
-        "2666458195",
-        "2666052925",
-        "2665714659",
-        "2664402452",
-        "2662712308",
-        "2662575068",
-        "2662170547"
-      ],
-      "dong": "105동",
-      "type": "78OB",
-      "floor": "중/58층",
-      "direction": "남서향",
-      "floorCat": "중층",
-      "priceRaw": "6억 ~ 6억 2,000",
+      "priceRaw": "6억",
       "minPrice": 6.0,
-      "maxPrice": 6.2,
+      "maxPrice": 6.0,
       "confirmDate": "2026.12.08",
-      "agencyCount": 8,
-      "agencyInfo": "중개사 8곳 공동등록",
+      "agencyCount": 7,
+      "agencyInfo": "중개사 7곳 공동등록",
       "desc": "",
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_38",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_50",
       "articleId": null,
       "articleNos": [
-        "2666746692",
         "2666802358",
+        "2666746692",
         "2664858049",
         "2664523333",
         "2664297922",
@@ -1156,120 +1440,34 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_39",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_51",
       "articleId": null,
       "articleNos": [
-        "2666720457",
-        "2666802761",
-        "2664672604"
+        "2666713060",
+        "2666458195",
+        "2666052925",
+        "2665714659",
+        "2664402452",
+        "2662712308",
+        "2662575068",
+        "2662170547"
       ],
-      "dong": "102동",
+      "dong": "105동",
       "type": "78OB",
       "floor": "중/58층",
       "direction": "남서향",
       "floorCat": "중층",
-      "priceRaw": "6억 5,000",
-      "minPrice": 6.5,
-      "maxPrice": 6.5,
-      "confirmDate": "2026.12.08",
-      "agencyCount": 3,
-      "agencyInfo": "중개사 3곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_40",
-      "articleId": null,
-      "articleNos": [
-        "2666724917",
-        "2664949079",
-        "2664278699"
-      ],
-      "dong": "103동",
-      "type": "78OB",
-      "floor": "고/58층",
-      "direction": "남서향",
-      "floorCat": "고층",
-      "priceRaw": "6억 5,000",
-      "minPrice": 6.5,
-      "maxPrice": 6.5,
-      "confirmDate": "2026.12.08",
-      "agencyCount": 3,
-      "agencyInfo": "중개사 3곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_41",
-      "articleId": null,
-      "articleNos": [
-        "2666620398",
-        "2666518640",
-        "2666173141",
-        "2666160679",
-        "2662353743",
-        "2660910629"
-      ],
-      "dong": "101동",
-      "type": "78OB",
-      "floor": "고/58층",
-      "direction": "남서향",
-      "floorCat": "고층",
-      "priceRaw": "6억 5,000",
-      "minPrice": 6.5,
-      "maxPrice": 6.5,
-      "confirmDate": "2026.12.08",
-      "agencyCount": 6,
-      "agencyInfo": "중개사 6곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_42",
-      "articleId": null,
-      "articleNos": [
-        "2666616424",
-        "2666381386",
-        "2663938102"
-      ],
-      "dong": "102동",
-      "type": "78OB",
-      "floor": "저/58층",
-      "direction": "남동향",
-      "floorCat": "저층",
-      "priceRaw": "6억",
+      "priceRaw": "6억 ~ 6억 2,000",
       "minPrice": 6.0,
-      "maxPrice": 6.0,
+      "maxPrice": 6.2,
       "confirmDate": "2026.12.08",
-      "agencyCount": 3,
-      "agencyInfo": "중개사 3곳 공동등록",
+      "agencyCount": 8,
+      "agencyInfo": "중개사 8곳 공동등록",
       "desc": "",
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_43",
-      "articleId": null,
-      "articleNos": [
-        "2666625432",
-        "2665852907",
-        "2664167291"
-      ],
-      "dong": "102동",
-      "type": "84OA",
-      "floor": "고/58층",
-      "direction": "북서향",
-      "floorCat": "고층",
-      "priceRaw": "8억",
-      "minPrice": 8.0,
-      "maxPrice": 8.0,
-      "confirmDate": "2026.12.08",
-      "agencyCount": 3,
-      "agencyInfo": "중개사 3곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_44",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_52",
       "articleId": null,
       "articleNos": [
         "2666511095",
@@ -1297,29 +1495,53 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_45",
-      "articleId": null,
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_53",
+      "articleId": "2666566873",
       "articleNos": [
-        "2666381371",
-        "2664244532",
-        "2660974084"
+        "2666566873"
       ],
-      "dong": "102동",
+      "dong": "105동",
       "type": "78OB",
       "floor": "저/58층",
       "direction": "남서향",
       "floorCat": "저층",
-      "priceRaw": "6억",
-      "minPrice": 6.0,
-      "maxPrice": 6.0,
+      "priceRaw": "5억 7,000",
+      "minPrice": 5.7,
+      "maxPrice": 5.7,
       "confirmDate": "2026.12.07",
-      "agencyCount": 3,
-      "agencyInfo": "중개사 3곳 공동등록",
+      "agencyCount": 1,
+      "agencyInfo": "",
       "desc": "",
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_46",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_54",
+      "articleId": null,
+      "articleNos": [
+        "2666511090",
+        "2665505421",
+        "2665423401",
+        "2664128738",
+        "2663796001",
+        "2662686703",
+        "2661807865"
+      ],
+      "dong": "102동",
+      "type": "78OB",
+      "floor": "고/58층",
+      "direction": "남서향",
+      "floorCat": "고층",
+      "priceRaw": "6억 2,000 ~ 6억 5,000",
+      "minPrice": 6.2,
+      "maxPrice": 6.5,
+      "confirmDate": "2026.12.07",
+      "agencyCount": 7,
+      "agencyInfo": "중개사 7곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_55",
       "articleId": null,
       "articleNos": [
         "2666458742",
@@ -1342,7 +1564,29 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_47",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_56",
+      "articleId": null,
+      "articleNos": [
+        "2666381371",
+        "2664244532",
+        "2660974084"
+      ],
+      "dong": "102동",
+      "type": "78OB",
+      "floor": "저/58층",
+      "direction": "남서향",
+      "floorCat": "저층",
+      "priceRaw": "6억",
+      "minPrice": 6.0,
+      "maxPrice": 6.0,
+      "confirmDate": "2026.12.07",
+      "agencyCount": 3,
+      "agencyInfo": "중개사 3곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_57",
       "articleId": null,
       "articleNos": [
         "2666518360",
@@ -1365,7 +1609,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_48",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_58",
       "articleId": null,
       "articleNos": [
         "2666770267",
@@ -1388,81 +1632,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_49",
-      "articleId": "2666566873",
-      "articleNos": [
-        "2666566873"
-      ],
-      "dong": "105동",
-      "type": "78OB",
-      "floor": "저/58층",
-      "direction": "남서향",
-      "floorCat": "저층",
-      "priceRaw": "5억 7,000",
-      "minPrice": 5.7,
-      "maxPrice": 5.7,
-      "confirmDate": "2026.12.07",
-      "agencyCount": 1,
-      "agencyInfo": "",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_50",
-      "articleId": null,
-      "articleNos": [
-        "2666401317",
-        "2666162547",
-        "2665520858",
-        "2665484982",
-        "2664674649",
-        "2664475121",
-        "2664244521",
-        "2663225659",
-        "2662712306"
-      ],
-      "dong": "102동",
-      "type": "78OB",
-      "floor": "고/58층",
-      "direction": "남서향",
-      "floorCat": "고층",
-      "priceRaw": "6억 ~ 6억 7,000",
-      "minPrice": 6.0,
-      "maxPrice": 6.7,
-      "confirmDate": "2026.12.07",
-      "agencyCount": 9,
-      "agencyInfo": "중개사 9곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_51",
-      "articleId": null,
-      "articleNos": [
-        "2666511090",
-        "2665423401",
-        "2665505421",
-        "2664128738",
-        "2663796001",
-        "2662686703",
-        "2661807865"
-      ],
-      "dong": "102동",
-      "type": "78OB",
-      "floor": "고/58층",
-      "direction": "남서향",
-      "floorCat": "고층",
-      "priceRaw": "6억 2,000 ~ 6억 5,000",
-      "minPrice": 6.2,
-      "maxPrice": 6.5,
-      "confirmDate": "2026.12.07",
-      "agencyCount": 7,
-      "agencyInfo": "중개사 7곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_52",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_59",
       "articleId": null,
       "articleNos": [
         "2666143184",
@@ -1484,7 +1654,27 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_53",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_60",
+      "articleId": "2666155203",
+      "articleNos": [
+        "2666155203"
+      ],
+      "dong": "105동",
+      "type": "84OA",
+      "floor": "고/58층",
+      "direction": "북서향",
+      "floorCat": "고층",
+      "priceRaw": "7억",
+      "minPrice": 7.0,
+      "maxPrice": 7.0,
+      "confirmDate": "2026.12.05",
+      "agencyCount": 1,
+      "agencyInfo": "",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_61",
       "articleId": null,
       "articleNos": [
         "2666154735",
@@ -1505,41 +1695,21 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_54",
-      "articleId": "2666155203",
-      "articleNos": [
-        "2666155203"
-      ],
-      "dong": "105동",
-      "type": "84OA",
-      "floor": "고/58층",
-      "direction": "북서향",
-      "floorCat": "고층",
-      "priceRaw": "7억",
-      "minPrice": 7.0,
-      "maxPrice": 7.0,
-      "confirmDate": "2026.12.05",
-      "agencyCount": 1,
-      "agencyInfo": "",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_55",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_62",
       "articleId": null,
       "articleNos": [
         "2664576654",
         "2664523394",
         "2664475321",
-        "2663627021",
         "2663568545",
+        "2663627021",
         "2663520636",
         "2663299366",
         "2662677773",
         "2662583486",
         "2662424253",
-        "2662208718",
         "2662143143",
+        "2662208718",
         "2661812632",
         "2661168619"
       ],
@@ -1558,7 +1728,48 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_56",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_63",
+      "articleId": null,
+      "articleNos": [
+        "2665958721",
+        "2662586319"
+      ],
+      "dong": "103동",
+      "type": "78OB",
+      "floor": "중/58층",
+      "direction": "남서향",
+      "floorCat": "중층",
+      "priceRaw": "5억 8,000",
+      "minPrice": 5.8,
+      "maxPrice": 5.8,
+      "confirmDate": "2026.12.04",
+      "agencyCount": 2,
+      "agencyInfo": "중개사 2곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_64",
+      "articleId": "2666758899",
+      "articleNos": [
+        "2666758899"
+      ],
+      "dong": "105동",
+      "type": "78OB",
+      "floor": "40/58층",
+      "direction": "남서향",
+      "floorCat": "고층",
+      "priceRaw": "6억 6,000",
+      "minPrice": 6.6,
+      "maxPrice": 6.6,
+      "confirmDate": "2026.12.08",
+      "agencyCount": 1,
+      "agencyInfo": "",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_65",
       "articleId": null,
       "articleNos": [
         "2665853028",
@@ -1582,96 +1793,37 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_57",
-      "articleId": "2666021897",
-      "articleNos": [
-        "2666021897"
-      ],
-      "dong": "103동",
-      "type": "84OA",
-      "floor": "고/58층",
-      "direction": "북서향",
-      "floorCat": "고층",
-      "priceRaw": "10억",
-      "minPrice": 10.0,
-      "maxPrice": 10.0,
-      "confirmDate": "2026.12.04",
-      "agencyCount": 1,
-      "agencyInfo": "",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_58",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_66",
       "articleId": null,
       "articleNos": [
-        "2665958721",
-        "2662586319"
+        "2667166891",
+        "2666024723",
+        "2666308672",
+        "2665231095",
+        "2665493308",
+        "2664514878",
+        "2663382105",
+        "2663667436",
+        "2662910988",
+        "2662568809",
+        "2662606701"
       ],
       "dong": "103동",
       "type": "78OB",
-      "floor": "중/58층",
+      "floor": "저/58층",
       "direction": "남서향",
-      "floorCat": "중층",
-      "priceRaw": "5억 8,000",
-      "minPrice": 5.8,
-      "maxPrice": 5.8,
-      "confirmDate": "2026.12.04",
-      "agencyCount": 2,
-      "agencyInfo": "중개사 2곳 공동등록",
+      "floorCat": "저층",
+      "priceRaw": "5억 5,000",
+      "minPrice": 5.5,
+      "maxPrice": 5.5,
+      "confirmDate": "2026.12.10",
+      "agencyCount": 11,
+      "agencyInfo": "중개사 11곳 공동등록",
       "desc": "",
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_59",
-      "articleId": "2666758899",
-      "articleNos": [
-        "2666758899"
-      ],
-      "dong": "105동",
-      "type": "78OB",
-      "floor": "40/58층",
-      "direction": "남서향",
-      "floorCat": "고층",
-      "priceRaw": "6억 6,000",
-      "minPrice": 6.6,
-      "maxPrice": 6.6,
-      "confirmDate": "2026.12.08",
-      "agencyCount": 1,
-      "agencyInfo": "",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_60",
-      "articleId": null,
-      "articleNos": [
-        "2666060035",
-        "2665931684",
-        "2665405251",
-        "2664230093",
-        "2663567580",
-        "2663418604",
-        "2662587819",
-        "2661345968",
-        "2661138992"
-      ],
-      "dong": "103동",
-      "type": "78OB",
-      "floor": "고/58층",
-      "direction": "남서향",
-      "floorCat": "고층",
-      "priceRaw": "6억 5,000",
-      "minPrice": 6.5,
-      "maxPrice": 6.5,
-      "confirmDate": "2026.12.04",
-      "agencyCount": 9,
-      "agencyInfo": "중개사 9곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_61",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_67",
       "articleId": "2665744133",
       "articleNos": [
         "2665744133"
@@ -1691,30 +1843,10 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_62",
-      "articleId": "2665757003",
-      "articleNos": [
-        "2665757003"
-      ],
-      "dong": "102동",
-      "type": "78OB",
-      "floor": "고/58층",
-      "direction": "남동향",
-      "floorCat": "고층",
-      "priceRaw": "6억",
-      "minPrice": 6.0,
-      "maxPrice": 6.0,
-      "confirmDate": "2026.12.03",
-      "agencyCount": 1,
-      "agencyInfo": "",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_63",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_68",
       "articleId": null,
       "articleNos": [
-        "2666853321",
+        "2667166804",
         "2666724561",
         "2666570871",
         "2666307818",
@@ -1734,14 +1866,34 @@
       "priceRaw": "5억 6,000",
       "minPrice": 5.6,
       "maxPrice": 5.6,
-      "confirmDate": "2026.12.09",
+      "confirmDate": "2026.12.10",
       "agencyCount": 11,
       "agencyInfo": "중개사 11곳 공동등록",
       "desc": "",
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_64",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_69",
+      "articleId": "2665757003",
+      "articleNos": [
+        "2665757003"
+      ],
+      "dong": "102동",
+      "type": "78OB",
+      "floor": "고/58층",
+      "direction": "남동향",
+      "floorCat": "고층",
+      "priceRaw": "6억",
+      "minPrice": 6.0,
+      "maxPrice": 6.0,
+      "confirmDate": "2026.12.03",
+      "agencyCount": 1,
+      "agencyInfo": "",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_70",
       "articleId": "2665424796",
       "articleNos": [
         "2665424796"
@@ -1761,7 +1913,51 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_65",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_71",
+      "articleId": null,
+      "articleNos": [
+        "2665383283",
+        "2664858072",
+        "2664558371",
+        "2664605921",
+        "2664320811"
+      ],
+      "dong": "105동",
+      "type": "84OA",
+      "floor": "고/58층",
+      "direction": "북서향",
+      "floorCat": "고층",
+      "priceRaw": "7억 1,000",
+      "minPrice": 7.1,
+      "maxPrice": 7.1,
+      "confirmDate": "2026.12.02",
+      "agencyCount": 5,
+      "agencyInfo": "중개사 5곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_72",
+      "articleId": "2665489603",
+      "articleNos": [
+        "2665489603"
+      ],
+      "dong": "102동",
+      "type": "84OA",
+      "floor": "고/58층",
+      "direction": "북동향",
+      "floorCat": "고층",
+      "priceRaw": "7억 5,000",
+      "minPrice": 7.5,
+      "maxPrice": 7.5,
+      "confirmDate": "2026.12.02",
+      "agencyCount": 1,
+      "agencyInfo": "",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_73",
       "articleId": null,
       "articleNos": [
         "2665405231",
@@ -1782,141 +1978,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_66",
-      "articleId": null,
-      "articleNos": [
-        "2666853490",
-        "2666024723",
-        "2666308672",
-        "2665231095",
-        "2665493308",
-        "2664514878",
-        "2663382105",
-        "2663667436",
-        "2662910988",
-        "2662568809",
-        "2662606701"
-      ],
-      "dong": "103동",
-      "type": "78OB",
-      "floor": "저/58층",
-      "direction": "남서향",
-      "floorCat": "저층",
-      "priceRaw": "5억 5,000",
-      "minPrice": 5.5,
-      "maxPrice": 5.5,
-      "confirmDate": "2026.12.09",
-      "agencyCount": 11,
-      "agencyInfo": "중개사 11곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_67",
-      "articleId": null,
-      "articleNos": [
-        "2665383283",
-        "2664858072",
-        "2664605921",
-        "2664558371",
-        "2664320811"
-      ],
-      "dong": "105동",
-      "type": "84OA",
-      "floor": "고/58층",
-      "direction": "북서향",
-      "floorCat": "고층",
-      "priceRaw": "7억 1,000",
-      "minPrice": 7.1,
-      "maxPrice": 7.1,
-      "confirmDate": "2026.12.02",
-      "agencyCount": 5,
-      "agencyInfo": "중개사 5곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_68",
-      "articleId": "2665489603",
-      "articleNos": [
-        "2665489603"
-      ],
-      "dong": "102동",
-      "type": "84OA",
-      "floor": "고/58층",
-      "direction": "북동향",
-      "floorCat": "고층",
-      "priceRaw": "7억 5,000",
-      "minPrice": 7.5,
-      "maxPrice": 7.5,
-      "confirmDate": "2026.12.02",
-      "agencyCount": 1,
-      "agencyInfo": "",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_69",
-      "articleId": "2664820794",
-      "articleNos": [
-        "2664820794"
-      ],
-      "dong": "103동",
-      "type": "78OB",
-      "floor": "중/58층",
-      "direction": "남서향",
-      "floorCat": "중층",
-      "priceRaw": "5억 7,000",
-      "minPrice": 5.7,
-      "maxPrice": 5.7,
-      "confirmDate": "2026.11.30",
-      "agencyCount": 1,
-      "agencyInfo": "",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_70",
-      "articleId": "2664741113",
-      "articleNos": [
-        "2664741113"
-      ],
-      "dong": "101동",
-      "type": "84OA",
-      "floor": "저/58층",
-      "direction": "북서향",
-      "floorCat": "저층",
-      "priceRaw": "7억",
-      "minPrice": 7.0,
-      "maxPrice": 7.0,
-      "confirmDate": "2026.11.30",
-      "agencyCount": 1,
-      "agencyInfo": "",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_71",
-      "articleId": "2665028982",
-      "articleNos": [
-        "2665028982"
-      ],
-      "dong": "102동",
-      "type": "78OB",
-      "floor": "고/58층",
-      "direction": "남동향",
-      "floorCat": "고층",
-      "priceRaw": "6억",
-      "minPrice": 6.0,
-      "maxPrice": 6.0,
-      "confirmDate": "2026.11.30",
-      "agencyCount": 1,
-      "agencyInfo": "",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_72",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_74",
       "articleId": "2665028580",
       "articleNos": [
         "2665028580"
@@ -1936,7 +1998,47 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_73",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_75",
+      "articleId": "2664741113",
+      "articleNos": [
+        "2664741113"
+      ],
+      "dong": "101동",
+      "type": "84OA",
+      "floor": "저/58층",
+      "direction": "북서향",
+      "floorCat": "저층",
+      "priceRaw": "7억",
+      "minPrice": 7.0,
+      "maxPrice": 7.0,
+      "confirmDate": "2026.11.30",
+      "agencyCount": 1,
+      "agencyInfo": "",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_76",
+      "articleId": "2664820794",
+      "articleNos": [
+        "2664820794"
+      ],
+      "dong": "103동",
+      "type": "78OB",
+      "floor": "중/58층",
+      "direction": "남서향",
+      "floorCat": "중층",
+      "priceRaw": "5억 7,000",
+      "minPrice": 5.7,
+      "maxPrice": 5.7,
+      "confirmDate": "2026.11.30",
+      "agencyCount": 1,
+      "agencyInfo": "",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_77",
       "articleId": null,
       "articleNos": [
         "2664740871",
@@ -1957,7 +2059,27 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_74",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_78",
+      "articleId": "2664858058",
+      "articleNos": [
+        "2664858058"
+      ],
+      "dong": "102동",
+      "type": "78OB",
+      "floor": "저/58층",
+      "direction": "남동향",
+      "floorCat": "저층",
+      "priceRaw": "6억",
+      "minPrice": 6.0,
+      "maxPrice": 6.0,
+      "confirmDate": "2026.11.30",
+      "agencyCount": 1,
+      "agencyInfo": "",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_79",
       "articleId": null,
       "articleNos": [
         "2666303167",
@@ -1979,27 +2101,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_75",
-      "articleId": "2664858058",
-      "articleNos": [
-        "2664858058"
-      ],
-      "dong": "102동",
-      "type": "78OB",
-      "floor": "저/58층",
-      "direction": "남동향",
-      "floorCat": "저층",
-      "priceRaw": "6억",
-      "minPrice": 6.0,
-      "maxPrice": 6.0,
-      "confirmDate": "2026.11.30",
-      "agencyCount": 1,
-      "agencyInfo": "",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_76",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_80",
       "articleId": null,
       "articleNos": [
         "2664576670",
@@ -2023,27 +2125,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_77",
-      "articleId": "2664576648",
-      "articleNos": [
-        "2664576648"
-      ],
-      "dong": "101동",
-      "type": "78OB",
-      "floor": "중/58층",
-      "direction": "남서향",
-      "floorCat": "중층",
-      "priceRaw": "7억",
-      "minPrice": 7.0,
-      "maxPrice": 7.0,
-      "confirmDate": "2026.11.28",
-      "agencyCount": 1,
-      "agencyInfo": "",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_78",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_81",
       "articleId": "2664629868",
       "articleNos": [
         "2664629868"
@@ -2063,7 +2145,31 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_79",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_82",
+      "articleId": null,
+      "articleNos": [
+        "2664606907",
+        "2664558677",
+        "2664032505",
+        "2664095691",
+        "2662957779"
+      ],
+      "dong": "103동",
+      "type": "84OA",
+      "floor": "고/58층",
+      "direction": "북서향",
+      "floorCat": "고층",
+      "priceRaw": "7억 2,000",
+      "minPrice": 7.2,
+      "maxPrice": 7.2,
+      "confirmDate": "2026.11.28",
+      "agencyCount": 5,
+      "agencyInfo": "중개사 5곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_83",
       "articleId": "2664622559",
       "articleNos": [
         "2664622559"
@@ -2083,31 +2189,27 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_80",
-      "articleId": null,
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_84",
+      "articleId": "2664576648",
       "articleNos": [
-        "2664558677",
-        "2664606907",
-        "2664095691",
-        "2664032505",
-        "2662957779"
+        "2664576648"
       ],
-      "dong": "103동",
-      "type": "84OA",
-      "floor": "고/58층",
-      "direction": "북서향",
-      "floorCat": "고층",
-      "priceRaw": "7억 2,000",
-      "minPrice": 7.2,
-      "maxPrice": 7.2,
+      "dong": "101동",
+      "type": "78OB",
+      "floor": "중/58층",
+      "direction": "남서향",
+      "floorCat": "중층",
+      "priceRaw": "7억",
+      "minPrice": 7.0,
+      "maxPrice": 7.0,
       "confirmDate": "2026.11.28",
-      "agencyCount": 5,
-      "agencyInfo": "중개사 5곳 공동등록",
+      "agencyCount": 1,
+      "agencyInfo": "",
       "desc": "",
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_81",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_85",
       "articleId": null,
       "articleNos": [
         "2664523321",
@@ -2130,31 +2232,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_82",
-      "articleId": null,
-      "articleNos": [
-        "2663089384",
-        "2663415999",
-        "2663568137",
-        "2663299481",
-        "2662595897"
-      ],
-      "dong": "101동",
-      "type": "78OB",
-      "floor": "16/58층",
-      "direction": "남서향",
-      "floorCat": "저층",
-      "priceRaw": "7억",
-      "minPrice": 7.0,
-      "maxPrice": 7.0,
-      "confirmDate": "2026.11.23",
-      "agencyCount": 5,
-      "agencyInfo": "중개사 5곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_83",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_86",
       "articleId": "2664278956",
       "articleNos": [
         "2664278956"
@@ -2174,7 +2252,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_84",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_87",
       "articleId": null,
       "articleNos": [
         "2662577638",
@@ -2195,7 +2273,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_85",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_88",
       "articleId": null,
       "articleNos": [
         "2663942332",
@@ -2216,7 +2294,67 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_86",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_89",
+      "articleId": "2663521661",
+      "articleNos": [
+        "2663521661"
+      ],
+      "dong": "102동",
+      "type": "78OB",
+      "floor": "중/58층",
+      "direction": "남서향",
+      "floorCat": "중층",
+      "priceRaw": "6억 6,000",
+      "minPrice": 6.6,
+      "maxPrice": 6.6,
+      "confirmDate": "2026.11.23",
+      "agencyCount": 1,
+      "agencyInfo": "",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_90",
+      "articleId": "2663423159",
+      "articleNos": [
+        "2663423159"
+      ],
+      "dong": "101동",
+      "type": "84OA",
+      "floor": "저/58층",
+      "direction": "북서향",
+      "floorCat": "저층",
+      "priceRaw": "8억 5,000",
+      "minPrice": 8.5,
+      "maxPrice": 8.5,
+      "confirmDate": "2026.11.23",
+      "agencyCount": 1,
+      "agencyInfo": "",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_91",
+      "articleId": "2663641656",
+      "articleNos": [
+        "2663641656"
+      ],
+      "dong": "102동",
+      "type": "84OA",
+      "floor": "저/58층",
+      "direction": "북서향",
+      "floorCat": "저층",
+      "priceRaw": "6억 4,000",
+      "minPrice": 6.4,
+      "maxPrice": 6.4,
+      "confirmDate": "2026.11.23",
+      "agencyCount": 1,
+      "agencyInfo": "",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_92",
       "articleId": null,
       "articleNos": [
         "2663416336",
@@ -2237,39 +2375,40 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_87",
-      "articleId": "2663667550",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_93",
+      "articleId": null,
       "articleNos": [
-        "2663667550"
+        "2663568413",
+        "2663422924"
       ],
-      "dong": "103동",
-      "type": "78OB",
-      "floor": "저/58층",
-      "direction": "남서향",
-      "floorCat": "저층",
-      "priceRaw": "6억 5,000",
-      "minPrice": 6.5,
-      "maxPrice": 6.5,
-      "confirmDate": "2026.11.23",
-      "agencyCount": 1,
-      "agencyInfo": "",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_88",
-      "articleId": "2663641656",
-      "articleNos": [
-        "2663641656"
-      ],
-      "dong": "102동",
+      "dong": "105동",
       "type": "84OA",
       "floor": "저/58층",
       "direction": "북서향",
       "floorCat": "저층",
-      "priceRaw": "6억 4,000",
-      "minPrice": 6.4,
-      "maxPrice": 6.4,
+      "priceRaw": "7억 5,000",
+      "minPrice": 7.5,
+      "maxPrice": 7.5,
+      "confirmDate": "2026.11.23",
+      "agencyCount": 2,
+      "agencyInfo": "중개사 2곳 공동등록",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_94",
+      "articleId": "2663416474",
+      "articleNos": [
+        "2663416474"
+      ],
+      "dong": "105동",
+      "type": "84OA",
+      "floor": "고/58층",
+      "direction": "북서향",
+      "floorCat": "고층",
+      "priceRaw": "8억 5,000",
+      "minPrice": 8.5,
+      "maxPrice": 8.5,
       "confirmDate": "2026.11.23",
       "agencyCount": 1,
       "agencyInfo": "",
@@ -2277,7 +2416,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_89",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_95",
       "articleId": null,
       "articleNos": [
         "2663644538",
@@ -2298,67 +2437,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_90",
-      "articleId": "2663416474",
-      "articleNos": [
-        "2663416474"
-      ],
-      "dong": "105동",
-      "type": "84OA",
-      "floor": "고/58층",
-      "direction": "북서향",
-      "floorCat": "고층",
-      "priceRaw": "8억 5,000",
-      "minPrice": 8.5,
-      "maxPrice": 8.5,
-      "confirmDate": "2026.11.23",
-      "agencyCount": 1,
-      "agencyInfo": "",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_91",
-      "articleId": "2663423159",
-      "articleNos": [
-        "2663423159"
-      ],
-      "dong": "101동",
-      "type": "84OA",
-      "floor": "저/58층",
-      "direction": "북서향",
-      "floorCat": "저층",
-      "priceRaw": "8억 5,000",
-      "minPrice": 8.5,
-      "maxPrice": 8.5,
-      "confirmDate": "2026.11.23",
-      "agencyCount": 1,
-      "agencyInfo": "",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_92",
-      "articleId": "2663521661",
-      "articleNos": [
-        "2663521661"
-      ],
-      "dong": "102동",
-      "type": "78OB",
-      "floor": "중/58층",
-      "direction": "남서향",
-      "floorCat": "중층",
-      "priceRaw": "6억 6,000",
-      "minPrice": 6.6,
-      "maxPrice": 6.6,
-      "confirmDate": "2026.11.23",
-      "agencyCount": 1,
-      "agencyInfo": "",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_93",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_96",
       "articleId": null,
       "articleNos": [
         "2663520635",
@@ -2379,28 +2458,27 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_94",
-      "articleId": null,
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_97",
+      "articleId": "2663667550",
       "articleNos": [
-        "2663422924",
-        "2663568413"
+        "2663667550"
       ],
-      "dong": "105동",
-      "type": "84OA",
+      "dong": "103동",
+      "type": "78OB",
       "floor": "저/58층",
-      "direction": "북서향",
+      "direction": "남서향",
       "floorCat": "저층",
-      "priceRaw": "7억 5,000",
-      "minPrice": 7.5,
-      "maxPrice": 7.5,
+      "priceRaw": "6억 5,000",
+      "minPrice": 6.5,
+      "maxPrice": 6.5,
       "confirmDate": "2026.11.23",
-      "agencyCount": 2,
-      "agencyInfo": "중개사 2곳 공동등록",
+      "agencyCount": 1,
+      "agencyInfo": "",
       "desc": "",
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_95",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_98",
       "articleId": "2663520643",
       "articleNos": [
         "2663520643"
@@ -2420,27 +2498,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_96",
-      "articleId": "2663297725",
-      "articleNos": [
-        "2663297725"
-      ],
-      "dong": "103동",
-      "type": "84OA",
-      "floor": "중/58층",
-      "direction": "북서향",
-      "floorCat": "중층",
-      "priceRaw": "7억 2,000",
-      "minPrice": 7.2,
-      "maxPrice": 7.2,
-      "confirmDate": "2026.11.21",
-      "agencyCount": 1,
-      "agencyInfo": "",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_97",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_99",
       "articleId": "2663299281",
       "articleNos": [
         "2663299281"
@@ -2460,7 +2518,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_98",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_100",
       "articleId": null,
       "articleNos": [
         "2663299797",
@@ -2481,27 +2539,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_99",
-      "articleId": "2663193649",
-      "articleNos": [
-        "2663193649"
-      ],
-      "dong": "101동",
-      "type": "84OA",
-      "floor": "저/58층",
-      "direction": "북서향",
-      "floorCat": "저층",
-      "priceRaw": "5억 8,000",
-      "minPrice": 5.8,
-      "maxPrice": 5.8,
-      "confirmDate": "2026.11.21",
-      "agencyCount": 1,
-      "agencyInfo": "",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_100",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_101",
       "articleId": "2663021817",
       "articleNos": [
         "2663021817"
@@ -2521,7 +2559,27 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_101",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_102",
+      "articleId": "2663193649",
+      "articleNos": [
+        "2663193649"
+      ],
+      "dong": "101동",
+      "type": "84OA",
+      "floor": "저/58층",
+      "direction": "북서향",
+      "floorCat": "저층",
+      "priceRaw": "5억 8,000",
+      "minPrice": 5.8,
+      "maxPrice": 5.8,
+      "confirmDate": "2026.11.21",
+      "agencyCount": 1,
+      "agencyInfo": "",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_103",
       "articleId": "2664858084",
       "articleNos": [
         "2664858084"
@@ -2541,7 +2599,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_102",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_104",
       "articleId": "2662712305",
       "articleNos": [
         "2662712305"
@@ -2561,7 +2619,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_103",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_105",
       "articleId": "2662783778",
       "articleNos": [
         "2662783778"
@@ -2581,7 +2639,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_104",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_106",
       "articleId": "2662586203",
       "articleNos": [
         "2662586203"
@@ -2601,7 +2659,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_105",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_107",
       "articleId": "2662424220",
       "articleNos": [
         "2662424220"
@@ -2621,7 +2679,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_106",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_108",
       "articleId": "2662208750",
       "articleNos": [
         "2662208750"
@@ -2641,29 +2699,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_107",
-      "articleId": null,
-      "articleNos": [
-        "2662170025",
-        "2661809059",
-        "2661549157"
-      ],
-      "dong": "102동",
-      "type": "84OA",
-      "floor": "고/58층",
-      "direction": "북동향",
-      "floorCat": "고층",
-      "priceRaw": "7억 ~ 7억 5,000",
-      "minPrice": 7.0,
-      "maxPrice": 7.5,
-      "confirmDate": "2026.11.16",
-      "agencyCount": 3,
-      "agencyInfo": "중개사 3곳 공동등록",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_108",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_109",
       "articleId": "2662094097",
       "articleNos": [
         "2662094097"
@@ -2683,7 +2719,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_109",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_110",
       "articleId": "2663089381",
       "articleNos": [
         "2663089381"
@@ -2703,7 +2739,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_110",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_111",
       "articleId": "2661669547",
       "articleNos": [
         "2661669547"
@@ -2723,7 +2759,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_111",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_112",
       "articleId": "2661691553",
       "articleNos": [
         "2661691553"
@@ -2743,7 +2779,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_112",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_113",
       "articleId": "2661374683",
       "articleNos": [
         "2661374683"
@@ -2763,7 +2799,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_113",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_114",
       "articleId": "2661168599",
       "articleNos": [
         "2661168599"
@@ -2783,7 +2819,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_114",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_115",
       "articleId": "2660907936",
       "articleNos": [
         "2660907936"
@@ -2803,7 +2839,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_115",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_116",
       "articleId": "2663077797",
       "articleNos": [
         "2663077797"
@@ -2823,7 +2859,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_116",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_117",
       "articleId": "2662806340",
       "articleNos": [
         "2662806340"
@@ -2843,27 +2879,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_117",
-      "articleId": "2666134332",
-      "articleNos": [
-        "2666134332"
-      ],
-      "dong": "105동",
-      "type": "78OB",
-      "floor": "고/58층",
-      "direction": "서향",
-      "floorCat": "고층",
-      "priceRaw": "6억 5,000",
-      "minPrice": 6.5,
-      "maxPrice": 6.5,
-      "confirmDate": "2026.12.05",
-      "agencyCount": 1,
-      "agencyInfo": "",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_118",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_118",
       "articleId": "2666134595",
       "articleNos": [
         "2666134595"
@@ -2883,7 +2899,27 @@
       "baseTag": ""
     },
     {
-      "id": "nas_3527600ba97d4f50b856f68df4ac5451_119",
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_119",
+      "articleId": "2666134332",
+      "articleNos": [
+        "2666134332"
+      ],
+      "dong": "105동",
+      "type": "78OB",
+      "floor": "고/58층",
+      "direction": "서향",
+      "floorCat": "고층",
+      "priceRaw": "6억 5,000",
+      "minPrice": 6.5,
+      "maxPrice": 6.5,
+      "confirmDate": "2026.12.05",
+      "agencyCount": 1,
+      "agencyInfo": "",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_99b612fbe85d4ceaaedb7bdc089b9daa_120",
       "articleId": "2664108484",
       "articleNos": [
         "2664108484"
@@ -2909,17 +2945,17 @@
     "kind": "naver-live",
     "url": "https://fin.land.naver.com/complexes/140635",
     "collectionPath": "nas-docker",
-    "runId": "3527600ba97d4f50b856f68df4ac5451",
-    "importPath": "nas-imports/140635/3527600ba97d4f50b856f68df4ac5451.json",
-    "importCommit": "3b25d950f580fa58eed1e081514497e4693bfe54",
-    "articleCount": 617
+    "runId": "99b612fbe85d4ceaaedb7bdc089b9daa",
+    "importPath": "nas-imports/140635/99b612fbe85d4ceaaedb7bdc089b9daa.json",
+    "importCommit": "2699a6acd52c2000e14915ca2c3d2130826d14ac",
+    "articleCount": 634
   },
   "validation": {
     "complete": true,
-    "declaredCount": 120,
-    "parsedCount": 120,
+    "declaredCount": 121,
+    "parsedCount": 121,
     "method": "nas-full-card-member-price-validation",
-    "identityCount": 46
+    "identityCount": 43
   },
-  "label": "2026-12-10 09:27"
+  "label": "2026-12-10 21:28"
 }
