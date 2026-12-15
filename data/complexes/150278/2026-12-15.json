@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
   "date": "2026-12-15",
-  "collectedAt": "2026-12-15T03:25:07+09:00",
+  "collectedAt": "2026-12-15T15:24:56+09:00",
   "count": 9,
   "declaredCount": 9,
   "items": [
     {
-      "id": "nas_efc4f91927e64ea0b508f81aba94132e_0",
+      "id": "nas_ed7be4870a204f78b939c56b4914c620_0",
       "articleId": null,
       "articleNos": [
         "2668048330",
@@ -28,7 +28,27 @@
       "baseTag": ""
     },
     {
-      "id": "nas_efc4f91927e64ea0b508f81aba94132e_1",
+      "id": "nas_ed7be4870a204f78b939c56b4914c620_1",
+      "articleId": "2668170445",
+      "articleNos": [
+        "2668170445"
+      ],
+      "dong": "101동",
+      "type": "115D㎡ (전용84.99D)",
+      "floor": "고/32층",
+      "direction": "남향",
+      "floorCat": "고층",
+      "priceRaw": "15억 8,000",
+      "minPrice": 15.8,
+      "maxPrice": 15.8,
+      "confirmDate": "2026.12.15",
+      "agencyCount": 1,
+      "agencyInfo": "",
+      "desc": "",
+      "baseTag": ""
+    },
+    {
+      "id": "nas_ed7be4870a204f78b939c56b4914c620_2",
       "articleId": "2667801356",
       "articleNos": [
         "2667801356"
@@ -48,7 +68,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_efc4f91927e64ea0b508f81aba94132e_2",
+      "id": "nas_ed7be4870a204f78b939c56b4914c620_3",
       "articleId": "2667778154",
       "articleNos": [
         "2667778154"
@@ -68,7 +88,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_efc4f91927e64ea0b508f81aba94132e_3",
+      "id": "nas_ed7be4870a204f78b939c56b4914c620_4",
       "articleId": "2667222995",
       "articleNos": [
         "2667222995"
@@ -88,7 +108,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_efc4f91927e64ea0b508f81aba94132e_4",
+      "id": "nas_ed7be4870a204f78b939c56b4914c620_5",
       "articleId": "2667010507",
       "articleNos": [
         "2667010507"
@@ -108,7 +128,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_efc4f91927e64ea0b508f81aba94132e_5",
+      "id": "nas_ed7be4870a204f78b939c56b4914c620_6",
       "articleId": null,
       "articleNos": [
         "2666649342",
@@ -134,7 +154,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_efc4f91927e64ea0b508f81aba94132e_6",
+      "id": "nas_ed7be4870a204f78b939c56b4914c620_7",
       "articleId": null,
       "articleNos": [
         "2665601986",
@@ -155,27 +175,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_efc4f91927e64ea0b508f81aba94132e_7",
-      "articleId": "2665412478",
-      "articleNos": [
-        "2665412478"
-      ],
-      "dong": "101동",
-      "type": "115D㎡ (전용84.99D)",
-      "floor": "고/32층",
-      "direction": "남향",
-      "floorCat": "고층",
-      "priceRaw": "15억 8,000",
-      "minPrice": 15.8,
-      "maxPrice": 15.8,
-      "confirmDate": "2026.12.02",
-      "agencyCount": 1,
-      "agencyInfo": "",
-      "desc": "",
-      "baseTag": ""
-    },
-    {
-      "id": "nas_efc4f91927e64ea0b508f81aba94132e_8",
+      "id": "nas_ed7be4870a204f78b939c56b4914c620_8",
       "articleId": "2663891019",
       "articleNos": [
         "2663891019"
@@ -201,9 +201,9 @@
     "kind": "naver-live",
     "url": "https://fin.land.naver.com/complexes/150278",
     "collectionPath": "nas-docker",
-    "runId": "efc4f91927e64ea0b508f81aba94132e",
-    "importPath": "nas-imports/150278/efc4f91927e64ea0b508f81aba94132e.json",
-    "importCommit": "5f9eb5a7f97a4fc5ce16753e001bce3eee502e6a",
+    "runId": "ed7be4870a204f78b939c56b4914c620",
+    "importPath": "nas-imports/150278/ed7be4870a204f78b939c56b4914c620.json",
+    "importCommit": "1ad26336ab7a2446f71c7513f49a1fac2f99bb1d",
     "articleCount": 18
   },
   "validation": {
@@ -213,5 +213,5 @@
     "method": "nas-full-card-member-price-validation",
     "identityCount": 6
   },
-  "label": "2026-12-15 03:25"
+  "label": "2026-12-15 15:24"
 }
