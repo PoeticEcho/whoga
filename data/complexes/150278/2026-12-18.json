@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
   "date": "2026-12-18",
-  "collectedAt": "2026-12-18T03:25:33+09:00",
+  "collectedAt": "2026-12-18T15:25:24+09:00",
   "count": 9,
   "declaredCount": 9,
   "items": [
     {
-      "id": "nas_97a7ee9c76674d2e9c93f8988d821c90_0",
+      "id": "nas_774a614e68ee441bafa89bb819df6344_0",
       "articleId": null,
       "articleNos": [
         "2668048330",
@@ -28,7 +28,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_97a7ee9c76674d2e9c93f8988d821c90_1",
+      "id": "nas_774a614e68ee441bafa89bb819df6344_1",
       "articleId": "2668543498",
       "articleNos": [
         "2668543498"
@@ -48,7 +48,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_97a7ee9c76674d2e9c93f8988d821c90_2",
+      "id": "nas_774a614e68ee441bafa89bb819df6344_2",
       "articleId": null,
       "articleNos": [
         "2668592038",
@@ -74,7 +74,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_97a7ee9c76674d2e9c93f8988d821c90_3",
+      "id": "nas_774a614e68ee441bafa89bb819df6344_3",
       "articleId": "2668170445",
       "articleNos": [
         "2668170445"
@@ -94,7 +94,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_97a7ee9c76674d2e9c93f8988d821c90_4",
+      "id": "nas_774a614e68ee441bafa89bb819df6344_4",
       "articleId": "2667801356",
       "articleNos": [
         "2667801356"
@@ -114,7 +114,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_97a7ee9c76674d2e9c93f8988d821c90_5",
+      "id": "nas_774a614e68ee441bafa89bb819df6344_5",
       "articleId": "2667222995",
       "articleNos": [
         "2667222995"
@@ -134,7 +134,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_97a7ee9c76674d2e9c93f8988d821c90_6",
+      "id": "nas_774a614e68ee441bafa89bb819df6344_6",
       "articleId": "2667010507",
       "articleNos": [
         "2667010507"
@@ -154,7 +154,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_97a7ee9c76674d2e9c93f8988d821c90_7",
+      "id": "nas_774a614e68ee441bafa89bb819df6344_7",
       "articleId": null,
       "articleNos": [
         "2665601986",
@@ -175,7 +175,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_97a7ee9c76674d2e9c93f8988d821c90_8",
+      "id": "nas_774a614e68ee441bafa89bb819df6344_8",
       "articleId": "2663891019",
       "articleNos": [
         "2663891019"
@@ -201,9 +201,9 @@
     "kind": "naver-live",
     "url": "https://fin.land.naver.com/complexes/150278",
     "collectionPath": "nas-docker",
-    "runId": "97a7ee9c76674d2e9c93f8988d821c90",
-    "importPath": "nas-imports/150278/97a7ee9c76674d2e9c93f8988d821c90.json",
-    "importCommit": "f9d91d3a162b8434495d452a396eb8a77dd14605",
+    "runId": "774a614e68ee441bafa89bb819df6344",
+    "importPath": "nas-imports/150278/774a614e68ee441bafa89bb819df6344.json",
+    "importCommit": "46a50cff65ce2404c36dba9b694d08b5a77c7f97",
     "articleCount": 18
   },
   "validation": {
@@ -213,5 +213,5 @@
     "method": "nas-full-card-member-price-validation",
     "identityCount": 6
   },
-  "label": "2026-12-18 03:25"
+  "label": "2026-12-18 15:25"
 }
