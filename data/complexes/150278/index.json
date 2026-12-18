@@ -1,7 +1,18 @@
 {
   "schemaVersion": 2,
-  "latest": "2026-12-18",
+  "latest": "2026-12-19",
   "snapshots": [
+    {
+      "id": "2026-12-19",
+      "date": "2026-12-19",
+      "label": "2026-12-19 03:25",
+      "file": "2026-12-19.json",
+      "count": 9,
+      "declaredCount": 9,
+      "complete": true,
+      "sourceKind": "naver-live",
+      "collectedAt": "2026-12-19T03:25:37+09:00"
+    },
     {
       "id": "2026-12-18",
       "date": "2026-12-18",
