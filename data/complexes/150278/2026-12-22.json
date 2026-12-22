@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
   "date": "2026-12-22",
-  "collectedAt": "2026-12-22T03:25:54+09:00",
+  "collectedAt": "2026-12-22T15:25:52+09:00",
   "count": 8,
   "declaredCount": 8,
   "items": [
     {
-      "id": "nas_de2a907d01ba46a099867a04fa0d4699_0",
+      "id": "nas_2cde0b44b6bb40819c724dfb9bfae383_0",
       "articleId": null,
       "articleNos": [
         "2669056058",
@@ -28,11 +28,12 @@
       "baseTag": ""
     },
     {
-      "id": "nas_de2a907d01ba46a099867a04fa0d4699_1",
+      "id": "nas_2cde0b44b6bb40819c724dfb9bfae383_1",
       "articleId": null,
       "articleNos": [
+        "2669591020",
+        "2669609520",
         "2669415100",
-        "2668592038",
         "2668520403",
         "2665807432",
         "2663854189"
@@ -45,14 +46,14 @@
       "priceRaw": "17억 5,000 ~ 18억",
       "minPrice": 17.5,
       "maxPrice": 18.0,
-      "confirmDate": "2026.12.21",
-      "agencyCount": 5,
-      "agencyInfo": "중개사 5곳 공동등록",
+      "confirmDate": "2026.12.22",
+      "agencyCount": 6,
+      "agencyInfo": "중개사 6곳 공동등록",
       "desc": "",
       "baseTag": ""
     },
     {
-      "id": "nas_de2a907d01ba46a099867a04fa0d4699_2",
+      "id": "nas_2cde0b44b6bb40819c724dfb9bfae383_2",
       "articleId": "2668170445",
       "articleNos": [
         "2668170445"
@@ -72,7 +73,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_de2a907d01ba46a099867a04fa0d4699_3",
+      "id": "nas_2cde0b44b6bb40819c724dfb9bfae383_3",
       "articleId": "2667801356",
       "articleNos": [
         "2667801356"
@@ -92,7 +93,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_de2a907d01ba46a099867a04fa0d4699_4",
+      "id": "nas_2cde0b44b6bb40819c724dfb9bfae383_4",
       "articleId": "2667222995",
       "articleNos": [
         "2667222995"
@@ -112,7 +113,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_de2a907d01ba46a099867a04fa0d4699_5",
+      "id": "nas_2cde0b44b6bb40819c724dfb9bfae383_5",
       "articleId": "2667010507",
       "articleNos": [
         "2667010507"
@@ -132,7 +133,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_de2a907d01ba46a099867a04fa0d4699_6",
+      "id": "nas_2cde0b44b6bb40819c724dfb9bfae383_6",
       "articleId": null,
       "articleNos": [
         "2665601986",
@@ -153,7 +154,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_de2a907d01ba46a099867a04fa0d4699_7",
+      "id": "nas_2cde0b44b6bb40819c724dfb9bfae383_7",
       "articleId": "2663891019",
       "articleNos": [
         "2663891019"
@@ -179,10 +180,10 @@
     "kind": "naver-live",
     "url": "https://fin.land.naver.com/complexes/150278",
     "collectionPath": "nas-docker",
-    "runId": "de2a907d01ba46a099867a04fa0d4699",
-    "importPath": "nas-imports/150278/de2a907d01ba46a099867a04fa0d4699.json",
-    "importCommit": "2967215973b041cbbbdd72195dfd092f0bd1a4df",
-    "articleCount": 15
+    "runId": "2cde0b44b6bb40819c724dfb9bfae383",
+    "importPath": "nas-imports/150278/2cde0b44b6bb40819c724dfb9bfae383.json",
+    "importCommit": "9bf0a15112b2131b57c782a7c798534a7ff60eb7",
+    "articleCount": 16
   },
   "validation": {
     "complete": true,
@@ -191,5 +192,5 @@
     "method": "nas-full-card-member-price-validation",
     "identityCount": 5
   },
-  "label": "2026-12-22 03:25"
+  "label": "2026-12-22 15:25"
 }
