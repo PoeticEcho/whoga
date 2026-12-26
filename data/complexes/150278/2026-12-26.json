@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
   "date": "2026-12-26",
-  "collectedAt": "2026-12-26T03:26:16+09:00",
+  "collectedAt": "2026-12-26T15:26:24+09:00",
   "count": 7,
   "declaredCount": 7,
   "items": [
     {
-      "id": "nas_eabb55c1aa6d4861a480ffc94eaad75f_0",
+      "id": "nas_74d3a23d64984423b9289b2f21615859_0",
       "articleId": null,
       "articleNos": [
         "2669056058",
@@ -28,7 +28,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_eabb55c1aa6d4861a480ffc94eaad75f_1",
+      "id": "nas_74d3a23d64984423b9289b2f21615859_1",
       "articleId": null,
       "articleNos": [
         "2669591020",
@@ -52,7 +52,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_eabb55c1aa6d4861a480ffc94eaad75f_2",
+      "id": "nas_74d3a23d64984423b9289b2f21615859_2",
       "articleId": "2668170445",
       "articleNos": [
         "2668170445"
@@ -72,7 +72,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_eabb55c1aa6d4861a480ffc94eaad75f_3",
+      "id": "nas_74d3a23d64984423b9289b2f21615859_3",
       "articleId": "2667801356",
       "articleNos": [
         "2667801356"
@@ -92,7 +92,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_eabb55c1aa6d4861a480ffc94eaad75f_4",
+      "id": "nas_74d3a23d64984423b9289b2f21615859_4",
       "articleId": "2667222995",
       "articleNos": [
         "2667222995"
@@ -112,7 +112,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_eabb55c1aa6d4861a480ffc94eaad75f_5",
+      "id": "nas_74d3a23d64984423b9289b2f21615859_5",
       "articleId": "2667010507",
       "articleNos": [
         "2667010507"
@@ -132,7 +132,7 @@
       "baseTag": ""
     },
     {
-      "id": "nas_eabb55c1aa6d4861a480ffc94eaad75f_6",
+      "id": "nas_74d3a23d64984423b9289b2f21615859_6",
       "articleId": null,
       "articleNos": [
         "2665601986",
@@ -159,9 +159,9 @@
     "kind": "naver-live",
     "url": "https://fin.land.naver.com/complexes/150278",
     "collectionPath": "nas-docker",
-    "runId": "eabb55c1aa6d4861a480ffc94eaad75f",
-    "importPath": "nas-imports/150278/eabb55c1aa6d4861a480ffc94eaad75f.json",
-    "importCommit": "cfe83961f1b8a9ffc70f1df06319a2a3b9c9f313",
+    "runId": "74d3a23d64984423b9289b2f21615859",
+    "importPath": "nas-imports/150278/74d3a23d64984423b9289b2f21615859.json",
+    "importCommit": "bc4de0d16377af9084c95a2ae6b3ba0d3d2abf15",
     "articleCount": 14
   },
   "validation": {
@@ -171,5 +171,5 @@
     "method": "nas-full-card-member-price-validation",
     "identityCount": 4
   },
-  "label": "2026-12-26 03:26"
+  "label": "2026-12-26 15:26"
 }
