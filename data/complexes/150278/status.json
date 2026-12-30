@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "lastAttemptResult": "success",
-  "lastAttemptAt": "2026-12-30T15:27:10+09:00",
-  "lastSuccessAt": "2026-12-30T15:27:10+09:00",
-  "latestCollectedDate": "2026-12-30",
+  "lastAttemptAt": "2026-12-31T03:27:05+09:00",
+  "lastSuccessAt": "2026-12-31T03:27:05+09:00",
+  "latestCollectedDate": "2026-12-31",
   "sourceKind": "naver-live",
   "declaredCount": 7,
   "verifiedCount": 7,
